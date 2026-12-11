@@ -1369,6 +1369,10 @@ p {
   gap: 12px;
 }
 
+.feedback-form[hidden] {
+  display: none;
+}
+
 .feedback-form label {
   display: grid;
   gap: 7px;
