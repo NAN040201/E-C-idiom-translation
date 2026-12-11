@@ -1,0 +1,31 @@
+# Dependencies and tooling
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary, log, and local runtime files
+*.log
+*.tmp
+*.temp
+.cache/
+data/feedback.jsonl
+
+# Local build artifacts and analysis workspace
+outputs/
+reports/
+scripts/
+server.mjs
+package.json
+package-lock.json
+
+# Source and working data not needed by the static website
+data/source/
+*.csv
+*.xlsx

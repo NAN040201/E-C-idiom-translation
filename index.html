@@ -1,0 +1,1011 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Search English idioms and inspect aligned Chinese subtitle translations."
+    />
+    <meta name="theme-color" content="#fffdf4" />
+    <title>Easy As Idiom | Corpus Research</title>
+    <link rel="icon" type="image/png" href="./assets/logo-square.png" />
+    <script>
+      try {
+        const preferences = JSON.parse(
+          localStorage.getItem("easy-as-idiom-preferences") || "{}",
+        );
+        if (["yellow", "white", "dark", "green"].includes(preferences.theme)) {
+          document.documentElement.dataset.theme = preferences.theme;
+        }
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" aria-label="Easy As Idiom home">
+          <img
+            class="brand-logo"
+            src="./assets/logo-square.png"
+            alt="Easy As Idiom pie logo"
+            width="44"
+            height="44"
+          />
+          <span class="brand-copy">
+            <strong>Easy As Idiom</strong>
+          </span>
+        </a>
+
+        <div class="sidebar-label" data-i18n="workspace">Workspace</div>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <button class="nav-item is-active" data-view="search" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="6.5"></circle>
+              <path d="m16 16 4 4"></path>
+            </svg>
+            <span data-i18n="navSearch">Search &amp; Context</span>
+          </button>
+          <button class="nav-item" data-view="analytics" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 20V10"></path>
+              <path d="M12 20V4"></path>
+              <path d="M19 20v-7"></path>
+            </svg>
+            <span data-i18n="navAnalytics">Data Visualization</span>
+          </button>
+          <button class="nav-item" data-view="trainer" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"></path>
+              <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>
+              <path d="m9 9 2 2 4-4"></path>
+            </svg>
+            <span data-i18n="navTrainer">Idiom Trainer</span>
+          </button>
+          <button class="nav-item" data-view="project" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="8"></circle>
+              <path d="M12 11v5"></path>
+              <path d="M12 8h.01"></path>
+            </svg>
+            <span data-i18n="navProject">Project &amp; Feedback</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-rule"></div>
+        <button class="settings-button" id="settingsButton" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.86 1.86-.06-.06A1.7 1.7 0 0 0 16 18.4a1.7 1.7 0 0 0-1 .58 1.7 1.7 0 0 0-.4 1.1V20h-2.6v-.09a1.7 1.7 0 0 0-1.1-1.57 1.7 1.7 0 0 0-1.88.34l-.06.06-1.86-1.86.06-.06A1.7 1.7 0 0 0 7.5 15a1.7 1.7 0 0 0-.58-1 1.7 1.7 0 0 0-1.1-.4H5.7v-2.6h.09A1.7 1.7 0 0 0 7.36 9.9a1.7 1.7 0 0 0-.34-1.88L6.96 8l1.86-1.86.06.06A1.7 1.7 0 0 0 10.8 6.5a1.7 1.7 0 0 0 1-.58 1.7 1.7 0 0 0 .4-1.1V4h2.6v.09A1.7 1.7 0 0 0 17 5.66a1.7 1.7 0 0 0 1.88-.34L18.94 5.4l1.86 1.86-.06.06A1.7 1.7 0 0 0 20.4 9.2a1.7 1.7 0 0 0 .58 1 1.7 1.7 0 0 0 1.1.4h.09v2.6h-.09A1.7 1.7 0 0 0 20.5 14a1.7 1.7 0 0 0-.66.36l-.44.64Z"></path>
+          </svg>
+          <span data-i18n="settings">Settings</span>
+        </button>
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <button
+            class="menu-button"
+            id="menuButton"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 17h16"></path>
+            </svg>
+          </button>
+          <img
+            class="topbar-logo"
+            src="./assets/logo-square.png"
+            alt=""
+            width="30"
+            height="30"
+          />
+          <div class="breadcrumb">
+            <span>Easy As Idiom</span>
+            <span class="breadcrumb-separator">/</span>
+            <strong id="viewLabel">Search &amp; Context</strong>
+          </div>
+          <div class="topbar-meta">
+            <span class="live-dot"></span>
+            <span>Corpus online</span>
+            <span class="topbar-count" id="topbarCount">—</span>
+          </div>
+        </header>
+
+        <main id="main-content">
+          <section class="view is-active" id="searchView" aria-labelledby="searchTitle">
+            <div class="search-hero">
+              <h1 id="searchTitle" data-i18n="searchTitle">
+                Translating idioms as easy as pie
+              </h1>
+              <p class="hero-copy" data-i18n="searchIntro">
+                Search a complete idiom or any single word.
+              </p>
+
+              <form class="search-form" id="searchForm" role="search">
+                <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="11" cy="11" r="6.5"></circle>
+                  <path d="m16 16 4 4"></path>
+                </svg>
+                <input
+                  id="searchInput"
+                  type="search"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="Try “hand”, “clock”, or “spill the beans”"
+                  data-i18n-placeholder="searchPlaceholder"
+                  aria-label="Search idioms"
+                  data-i18n-aria-label="searchAria"
+                  aria-controls="suggestions"
+                  aria-expanded="false"
+                />
+                <button
+                  class="search-shortcut"
+                  id="searchShortcut"
+                  type="button"
+                  title="Focus search"
+                  aria-label="Focus search"
+                  data-i18n-title="searchShortcutFocus"
+                  data-i18n-aria-label="searchShortcutFocus"
+                >
+                  /
+                </button>
+                <button class="clear-button" id="clearSearch" type="button" aria-label="Clear search" data-i18n="clear">
+                  Clear
+                </button>
+              </form>
+              <div class="suggestions" id="suggestions" hidden></div>
+
+              <div class="quick-searches" aria-label="Example searches">
+                <span data-i18n="try">Try</span>
+                <button type="button" data-query="hand">hand</button>
+                <button type="button" data-query="beans">beans</button>
+                <button type="button" data-query="clock">clock</button>
+                <button type="button" data-query="dust">dust</button>
+              </div>
+            </div>
+
+            <div class="view-mode-bar">
+              <div class="view-mode-tabs" role="tablist" aria-label="Corpus display mode">
+                <button
+                  class="kwic-toggle is-active"
+                  id="defaultToggle"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  title="Show standard corpus view"
+                  aria-label="Show standard corpus view"
+                  data-i18n-title="defaultToggleTitle"
+                  data-i18n-aria-label="defaultToggleTitle"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6 4V4a1 1 0 0 1 1-1Z"></path>
+                  </svg>
+                  <span>Default</span>
+                </button>
+                <button
+                  class="kwic-toggle"
+                  id="kwicToggle"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  title="Show keyword in context"
+                  aria-label="Show keyword in context"
+                  data-i18n-title="kwicToggleTitle"
+                  data-i18n-aria-label="kwicToggleTitle"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6 4V4a1 1 0 0 1 1-1Z"></path>
+                  </svg>
+                  <span>KWIC</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="research-layout">
+              <aside class="match-column" aria-labelledby="matchHeading">
+                <div class="section-heading compact-heading">
+                  <div>
+                    <span class="section-kicker" data-i18n="idiomMatches">Idiom matches</span>
+                    <h2 id="matchHeading">
+                      <span id="matchCount">0</span>
+                      <span id="matchResultLabel">results</span>
+                    </h2>
+                  </div>
+                </div>
+                <div class="match-list" id="matchList"></div>
+              </aside>
+
+              <section class="detail-column" id="detailColumn" aria-live="polite">
+                <div class="empty-state" id="emptyState">
+                  <div class="empty-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="11" cy="11" r="6.5"></circle>
+                      <path d="m16 16 4 4"></path>
+                    </svg>
+                  </div>
+                  <h2 data-i18n="noIdiomTitle">No idiom found</h2>
+                  <p data-i18n="noIdiomCopy">Try a shorter word or a different spelling.</p>
+                </div>
+
+                <div id="idiomDetail" hidden>
+                  <div class="detail-head">
+                    <div>
+                      <span class="section-kicker" data-i18n="selectedIdiom">Selected idiom</span>
+                      <h2 id="idiomTitle"></h2>
+                    </div>
+                    <div class="detail-stats">
+                      <div>
+                        <strong id="occurrenceCount">0</strong>
+                        <span data-i18n="occurrences">occurrences</span>
+                      </div>
+                      <div>
+                        <strong id="equivalentCount">0</strong>
+                        <span data-i18n="translations">translations</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="equivalent-filter" id="equivalentFilter"></div>
+
+                  <div class="example-heading">
+                    <div>
+                      <span class="section-kicker" data-i18n="alignedExamples">Aligned examples</span>
+                      <h3 id="visibleExampleLabel">Examples</h3>
+                    </div>
+                    <button class="text-button" id="clearFilter" type="button" hidden>
+                      <span data-i18n="clearTranslationFilter">Clear translation filter</span>
+                    </button>
+                  </div>
+
+                  <div class="example-list" id="exampleList"></div>
+                </div>
+              </section>
+            </div>
+
+            <section class="kwic-panel" id="kwicPanel" hidden aria-live="polite">
+              <div class="kwic-heading">
+                <div>
+                  <span class="section-kicker">KWIC View</span>
+                  <h2 id="kwicIdiomTitle"></h2>
+                </div>
+                <span class="kwic-count" id="kwicCount"></span>
+              </div>
+              <div class="kwic-list" id="kwicList"></div>
+            </section>
+          </section>
+
+          <section class="view" id="analyticsView" aria-labelledby="analyticsTitle">
+            <div class="page-intro">
+              <h1 id="analyticsTitle" data-i18n="analyticsTitle">Data visualization</h1>
+              <p data-i18n="analyticsIntro">
+                Review corpus coverage and translation patterns, then open a
+                visual tool for another perspective.
+              </p>
+            </div>
+
+            <div id="analyticsOverview">
+              <div class="metric-grid" id="metricGrid"></div>
+
+              <div class="visual-grid">
+                <article class="viz-card">
+                  <div class="card-heading">
+                    <div>
+                      <span class="section-kicker" data-i18n="distribution">Distribution</span>
+                      <h2 data-i18n="translationStrategies">Translation strategies</h2>
+                    </div>
+                    <span class="card-note">
+                      <span id="vizOccurrenceCount">603</span>
+                      <span data-i18n="occurrences">occurrences</span>
+                    </span>
+                  </div>
+                  <div class="bar-chart" id="strategyChart"></div>
+                </article>
+
+                <article class="viz-card">
+                  <div class="card-heading">
+                    <div>
+                      <span class="section-kicker" data-i18n="variation">Variation</span>
+                      <h2 data-i18n="mostVaried">Most varied idioms</h2>
+                    </div>
+                    <span class="card-note" data-i18n="distinctEquivalents">
+                      Distinct Chinese equivalents
+                    </span>
+                  </div>
+                  <div class="variation-list" id="variationList"></div>
+                </article>
+              </div>
+
+            <div class="viz-launcher" id="vizLauncher">
+              <div class="viz-tool-grid">
+                <article class="viz-tool-card">
+                  <div class="tool-heading">
+                    <span class="tool-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <path d="M7.2 17.2a5.4 5.4 0 0 1 1-7.6 5.4 5.4 0 0 1 8.8-.2 3.9 3.9 0 0 1 1.9 7.2 5.1 5.1 0 0 1-2.9.9H8.4a4.1 4.1 0 0 1-1.2-3.3"></path>
+                      </svg>
+                    </span>
+                    <h2>Word Cloud</h2>
+                  </div>
+                  <p data-i18n="wordCloudDescription">
+                    Explore the most frequent idioms or Chinese translations in
+                    a flexible word cloud.
+                  </p>
+                  <button class="launch-button" type="button" data-open-tool="wordcloud">
+                    <span data-i18n="launchTool">Open tool</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 12h14"></path>
+                      <path d="m14 7 5 5-5 5"></path>
+                    </svg>
+                  </button>
+                </article>
+
+                <article class="viz-tool-card">
+                  <div class="tool-heading">
+                    <span class="tool-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="8"></circle>
+                        <path d="M12 4v8h8"></path>
+                      </svg>
+                    </span>
+                    <h2>Pie Chart</h2>
+                  </div>
+                  <p data-i18n="pieDescription">
+                    Compare the relative share of translation strategies across
+                    the reviewed corpus.
+                  </p>
+                  <button class="launch-button" type="button" data-open-tool="pie">
+                    <span data-i18n="launchTool">Open tool</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 12h14"></path>
+                      <path d="m14 7 5 5-5 5"></path>
+                    </svg>
+                  </button>
+                </article>
+
+                <article class="viz-tool-card">
+                  <div class="tool-heading">
+                    <span class="tool-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="8"></circle>
+                        <path d="M12 4v16M4 12h16M6.3 6.3l11.4 11.4M17.7 6.3 6.3 17.7"></path>
+                      </svg>
+                    </span>
+                    <h2>Nightingale Rose Chart</h2>
+                  </div>
+                  <p data-i18n="nightingaleDescription">
+                    Compare translation categories using petals with different
+                    lengths.
+                  </p>
+                  <button class="launch-button" type="button" data-open-tool="nightingale">
+                    <span data-i18n="launchTool">Open tool</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 12h14"></path>
+                      <path d="m14 7 5 5-5 5"></path>
+                    </svg>
+                  </button>
+                </article>
+
+                <article class="viz-tool-card">
+                  <div class="tool-heading">
+                    <span class="tool-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="8"></circle>
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 4v3M20 12h-3"></path>
+                      </svg>
+                    </span>
+                    <h2>Sunburst Diagram</h2>
+                  </div>
+                  <p data-i18n="sunburstDescription">
+                    Explore the hierarchy of idioms and translation strategies
+                    in concentric rings.
+                  </p>
+                  <button class="launch-button" type="button" data-open-tool="sunburst">
+                    <span data-i18n="launchTool">Open tool</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 12h14"></path>
+                      <path d="m14 7 5 5-5 5"></path>
+                    </svg>
+                  </button>
+                </article>
+              </div>
+            </div>
+            </div>
+
+            <section class="visualization-tool" id="wordCloudTool" hidden>
+              <button class="back-button" type="button" data-close-tool>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 12H5"></path>
+                  <path d="m10 7-5 5 5 5"></path>
+                </svg>
+                <span data-i18n="backToTools">Back to visualizations</span>
+              </button>
+              <div class="tool-page-heading">
+                <div>
+                  <span class="section-kicker" data-i18n="visualTool">Visual tool</span>
+                  <h2>Word Cloud</h2>
+                </div>
+                <div class="cloud-scope">
+                  <span data-i18n="allIdioms">All idioms</span>
+                  <strong id="wordCloudIdiomCount">177</strong>
+                </div>
+              </div>
+              <div class="word-cloud-shell">
+                <div class="word-cloud-stage" id="wordCloudStage"></div>
+                <div class="cloud-footer">
+                  <span data-i18n="wordCloudHint">
+                    Word size reflects the number of idioms containing each
+                    word. Select a term to search the corpus.
+                  </span>
+                  <span id="wordCloudSummary"></span>
+                </div>
+              </div>
+            </section>
+
+            <section class="visualization-tool" id="pieChartTool" hidden>
+              <button class="back-button" type="button" data-close-tool>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 12H5"></path>
+                  <path d="m10 7-5 5 5 5"></path>
+                </svg>
+                <span data-i18n="backToTools">Back to visualizations</span>
+              </button>
+              <div class="tool-page-heading">
+                <div>
+                  <span class="section-kicker" data-i18n="visualTool">Visual tool</span>
+                  <h2>Pie Chart</h2>
+                  <p class="tool-page-description" data-i18n="pieChartDescription">
+                    Semantic topic distribution across the classified idiom corpus.
+                  </p>
+                </div>
+                <span class="chart-total">
+                  <strong id="pieTotalIdioms">177</strong>
+                  <span data-i18n="idioms">idioms</span>
+                </span>
+              </div>
+              <div class="pie-layout">
+                <article class="pie-chart-card">
+                  <svg
+                    class="semantic-pie"
+                    id="semanticPieChart"
+                    viewBox="0 0 420 420"
+                    role="img"
+                    aria-label="Semantic category distribution"
+                  ></svg>
+                  <div class="pie-legend" id="pieLegend"></div>
+                </article>
+                <article class="pie-table-card">
+                  <span class="section-kicker" data-i18n="categoryBreakdown">
+                    Category breakdown
+                  </span>
+                  <h3 data-i18n="semanticCategories">Semantic categories</h3>
+                  <div class="pie-table-wrap">
+                    <table>
+                      <thead>
+                        <tr>
+                          <th data-i18n="category">Category</th>
+                          <th data-i18n="idiomCount">Count</th>
+                          <th data-i18n="share">Share</th>
+                        </tr>
+                      </thead>
+                      <tbody id="pieDataBody"></tbody>
+                    </table>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <section class="visualization-tool" id="nightingaleChartTool" hidden>
+              <button class="back-button" type="button" data-close-tool>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 12H5"></path>
+                  <path d="m10 7-5 5 5 5"></path>
+                </svg>
+                <span data-i18n="backToTools">Back to visualizations</span>
+              </button>
+              <div class="tool-page-heading">
+                <div>
+                  <span class="section-kicker" data-i18n="visualTool">Visual tool</span>
+                  <h2>Nightingale Rose Chart</h2>
+                  <p class="tool-page-description" data-i18n="roseChartDescription">
+                    Idiom counts by syntactic structure, shown with radial sectors.
+                  </p>
+                </div>
+                <span class="chart-total">
+                  <strong id="roseTotalIdioms">177</strong>
+                  <span data-i18n="idioms">idioms</span>
+                </span>
+              </div>
+              <div class="rose-layout">
+                <article class="rose-chart-card">
+                  <svg
+                    class="rose-chart"
+                    id="nightingaleChart"
+                    viewBox="0 0 460 460"
+                    role="img"
+                    aria-label="Idiom structure distribution"
+                  ></svg>
+                  <div class="rose-legend" id="roseLegend"></div>
+                  <p class="rose-note" data-i18n="roseRadiusNote">
+                    Sector radius represents idiom count. A minimum visible radius is used for the smallest category.
+                  </p>
+                </article>
+                <article class="rose-table-card">
+                  <span class="section-kicker" data-i18n="structureBreakdown">
+                    Structure breakdown
+                  </span>
+                  <h3 data-i18n="syntacticStructures">Syntactic structures</h3>
+                  <div class="pie-table-wrap">
+                    <table>
+                      <thead>
+                        <tr>
+                          <th data-i18n="structureType">Type</th>
+                          <th data-i18n="idiomCount">Count</th>
+                          <th data-i18n="share">Share</th>
+                          <th data-i18n="averageExamples">Avg. examples</th>
+                        </tr>
+                      </thead>
+                      <tbody id="roseDataBody"></tbody>
+                    </table>
+                  </div>
+                  <p class="rose-footnote" id="roseExamplesSummary"></p>
+                </article>
+              </div>
+            </section>
+
+            <section class="visualization-tool" id="sunburstChartTool" hidden>
+              <button class="back-button" type="button" data-close-tool>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 12H5"></path>
+                  <path d="m10 7-5 5 5 5"></path>
+                </svg>
+                <span data-i18n="backToTools">Back to visualizations</span>
+              </button>
+              <div class="tool-page-heading sunburst-page-heading">
+                <div>
+                  <span class="section-kicker" data-i18n="visualTool">Visual tool</span>
+                  <h2>Sunburst Diagram</h2>
+                  <p class="tool-page-description" data-i18n="sunburstToolDescription">
+                    Three levels: structure type, semantic category, and English idiom.
+                  </p>
+                </div>
+                <div class="sunburst-actions">
+                  <button id="randomSunburstButton" type="button" data-i18n="randomTen">
+                    Random 10 idioms
+                  </button>
+                  <button id="stratifiedSunburstButton" type="button" data-i18n="stratifiedTen">
+                    Stratified random 10
+                  </button>
+                </div>
+              </div>
+              <div class="sunburst-shell">
+                <div class="sunburst-chart-head">
+                  <strong data-i18n="sunburstHierarchy">
+                    Structure → Semantic category → Idiom
+                  </strong>
+                  <span id="sunburstStatus" data-i18n="allIdiomsStatus">
+                    Showing all 177 idioms
+                  </span>
+                </div>
+                <div
+                  class="sunburst-chart"
+                  id="sunburstChart"
+                  role="img"
+                  aria-label="Idiom structure and semantic sunburst"
+                ></div>
+                <p class="sunburst-note" data-i18n="sunburstNote">
+                  Sector angle represents idiom count. Hover to see the full path;
+                  click a node to drill down.
+                </p>
+              </div>
+            </section>
+
+            <section class="visualization-tool" id="visualizationPlaceholder" hidden>
+              <button class="back-button" type="button" data-close-tool>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 12H5"></path>
+                  <path d="m10 7-5 5 5 5"></path>
+                </svg>
+                <span data-i18n="backToTools">Back to visualizations</span>
+              </button>
+              <div class="coming-soon-card">
+                <span class="coming-soon-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="8"></circle>
+                    <path d="M12 4v8h8"></path>
+                  </svg>
+                </span>
+                <span class="section-kicker" data-i18n="comingSoon">Coming soon</span>
+                <h2 id="placeholderToolTitle"></h2>
+                <p id="placeholderToolCopy" data-i18n="comingSoonCopy">
+                  This visualization workspace is prepared and will be added in
+                  the next implementation stage.
+                </p>
+              </div>
+            </section>
+          </section>
+
+          <section class="view" id="projectView" aria-labelledby="projectTitle">
+            <div class="page-intro">
+              <h1 id="projectTitle" data-i18n="projectTitle">Project &amp; feedback</h1>
+              <p data-i18n="projectIntro">
+                A corpus-driven workspace for exploring how English idioms are
+                rendered in aligned Chinese audiovisual subtitles.
+              </p>
+            </div>
+
+            <section
+              class="project-card project-report"
+              aria-labelledby="projectReportTitle"
+            >
+              <div class="project-report-heading">
+                <span class="section-kicker" data-i18n="researchReport">
+                  Research report
+                </span>
+                <h2 id="projectReportTitle" data-i18n="reportTitle">Report</h2>
+              </div>
+
+              <div class="project-report-grid">
+                <article class="report-item">
+                  <span class="report-number" aria-hidden="true">01</span>
+                  <div>
+                    <h3 data-i18n="reportIntroductionTitle">Introduction</h3>
+                    <p data-i18n="reportIntroductionCopy">
+                      Established by convention, the meanings of idioms are often
+                      rooted in the cultures. Idiom translation is a challenge
+                      for subtitle translators.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="report-item">
+                  <span class="report-number" aria-hidden="true">02</span>
+                  <div>
+                    <h3 data-i18n="reportMotivationTitle">Research Motivation</h3>
+                    <p data-i18n="reportMotivationCopy">
+                      My passion for British and American television series
+                      sparked my interest in how English idioms are rendered in
+                      Chinese subtitles.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="report-item">
+                  <span class="report-number" aria-hidden="true">03</span>
+                  <div>
+                    <h3 data-i18n="reportMethodologyTitle">Methodology</h3>
+                    <p data-i18n="reportMethodologyCopy">
+                      I collected over 600 English–Chinese subtitle pairs from
+                      OpenSubtitles and used AI and codebook to assist with data
+                      cleaning and classification.
+                    </p>
+                  </div>
+                </article>
+
+                <article class="report-item">
+                  <span class="report-number" aria-hidden="true">04</span>
+                  <div>
+                    <h3 data-i18n="reportResultsTitle">Results</h3>
+                    <p data-i18n="reportResultsIntro">Six translation strategies:</p>
+                    <div class="report-strategy-list">
+                      <span data-i18n="reportStrategyFree">Free translation</span>
+                      <span data-i18n="reportStrategyLiteral">Literal translation</span>
+                      <span data-i18n="reportStrategyIdiomatic">Idiomatic substitution</span>
+                      <span data-i18n="reportStrategyOmission">Omission</span>
+                      <span data-i18n="reportStrategyImage">Image re-creation</span>
+                      <span data-i18n="reportStrategyAmplification">Amplification</span>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="report-item report-item-wide">
+                  <span class="report-number" aria-hidden="true">05</span>
+                  <div>
+                    <h3 data-i18n="reportConclusionTitle">Conclusion</h3>
+                    <p data-i18n="reportConclusionCopy">
+                      The study provides guidance for subtitle translators and
+                      helps to bridge the cultural gap between the source and
+                      target languages caused by idioms.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </section>
+
+            <article class="project-card project-codebook-card">
+              <div>
+                <span class="section-kicker" data-i18n="methodologyReference">
+                  Methodology reference
+                </span>
+                <h2 data-i18n="codebookTitle">Coding Codebook v2.0</h2>
+                <p data-i18n="codebookCopy">
+                  Read the complete operational definitions, decision rules,
+                  examples, and boundary cases for the six translation
+                  strategies used in this project.
+                </p>
+              </div>
+              <a class="project-codebook-link" href="./codebook.html">
+                <span data-i18n="openCodebook">Open the Codebook</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m14 7 5 5-5 5"></path>
+                </svg>
+              </a>
+            </article>
+
+            <article class="project-card project-codebook-card">
+              <div>
+                <span class="section-kicker" data-i18n="aiDeclarationKicker">
+                  AI transparency
+                </span>
+                <h2 data-i18n="aiDeclarationTitle">AI Use Declaration</h2>
+                <p data-i18n="aiDeclarationCopy">
+                  Review the AI tool used in this project, the tasks delegated
+                  to it, and the checks completed by hand.
+                </p>
+              </div>
+              <a class="project-codebook-link" href="./ai-declaration.html">
+                <span data-i18n="openAiDeclaration">Read the declaration</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m14 7 5 5-5 5"></path>
+                </svg>
+              </a>
+            </article>
+
+            <article class="project-card project-source-card">
+              <div class="project-source-copy">
+                <span class="section-kicker" data-i18n="idiomSource">
+                  Idiom source
+                </span>
+                <h2>MAGPIE Corpus</h2>
+                <p data-i18n="magpieSourceCopy">
+                  This is the MAGPIE Corpus, a large sense-annotated corpus of
+                  potentially idiomatic expressions (PIEs), based on the British
+                  National Corpus (BNC). The idiom inventory used in this project
+                  is drawn from this resource.
+                </p>
+              </div>
+              <a
+                class="project-source-link"
+                href="https://github.com/hslh/magpie-corpus"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span data-i18n="viewMagpieSource">View MAGPIE Corpus on GitHub</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m14 7 5 5-5 5"></path>
+                </svg>
+              </a>
+            </article>
+
+            <div class="project-grid">
+              <article class="project-card project-overview">
+                <span class="section-kicker" data-i18n="aboutResource">About this resource</span>
+                <h2 data-i18n="corpusContains">What the corpus contains</h2>
+                <p data-i18n="corpusContainsCopy">
+                  The current review set contains 177 English idioms and 603
+                  English–Chinese subtitle examples. Each example retains an
+                  OpenSubtitles line number and a reviewed Chinese equivalent
+                  where the alignment could be identified.
+                </p>
+                <div class="project-facts">
+                  <div>
+                    <strong data-i18n="idiomSource">Idiom source</strong>
+                    <span>MAGPIE Corpus</span>
+                  </div>
+                  <div>
+                    <strong data-i18n="exampleSource">Example source</strong>
+                    <span>OpenSubtitles v2024</span>
+                  </div>
+                  <div>
+                    <strong data-i18n="languagePair">Language pair</strong>
+                    <span data-i18n="languagePairValue">English → Simplified Chinese</span>
+                  </div>
+                  <div>
+                    <strong data-i18n="textType">Text type</strong>
+                    <span data-i18n="textTypeValue">Audiovisual subtitles</span>
+                  </div>
+                  <div>
+                    <strong data-i18n="datasetStatus">Dataset status</strong>
+                    <span data-i18n="datasetStatusValue">Curated research sample</span>
+                  </div>
+                  <div>
+                    <strong data-i18n="corpusBasis">Idiom basis</strong>
+                    <span>British National Corpus (BNC)</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <span class="section-kicker" data-i18n="useLimitations">Use and limitations</span>
+                <h2 data-i18n="evidenceTitle">Read the examples as corpus evidence</h2>
+                <p data-i18n="evidenceCopy">
+                  Chinese lines are attested subtitle translations, not
+                  dictionary definitions or certified reference translations.
+                  Corpus line numbers support source checking in the aligned
+                  OpenSubtitles files.
+                </p>
+                <ul class="project-list">
+                  <li data-i18n="limitOne">The corpus is reviewed and filtered, not exhaustive.</li>
+                  <li data-i18n="limitTwo">Some occurrences intentionally have no aligned equivalent.</li>
+                  <li data-i18n="limitThree">Translation strategy labels describe the observed line.</li>
+                  <li data-i18n="limitSensitive">
+                    Some subtitle examples contain coarse or offensive language
+                    as unaltered source data.
+                  </li>
+                </ul>
+              </article>
+            </div>
+
+            <article class="feedback-card">
+              <div>
+                <span class="section-kicker" data-i18n="feedback">Feedback</span>
+                <h2 data-i18n="feedbackTitle">Report a data issue or suggest an improvement</h2>
+                <p data-i18n="feedbackCopy">
+                  Include the example ID when commenting on a specific subtitle
+                  pair.
+                </p>
+                <p
+                  class="feedback-static-note"
+                  id="feedbackStaticNotice"
+                  data-i18n="feedbackStaticNotice"
+                  hidden
+                >
+                  This public GitHub Pages version is static, so feedback cannot
+                  be submitted through this form. Please use the repository's
+                  issue page instead.
+                </p>
+              </div>
+              <form class="feedback-form" id="feedbackForm">
+                <label>
+                  <span data-i18n="name">Name</span>
+                  <input name="name" type="text" maxlength="80" required />
+                </label>
+                <label>
+                  <span data-i18n="email">Email</span>
+                  <input name="email" type="email" maxlength="160" required />
+                </label>
+                <label class="wide-field">
+                  <span data-i18n="message">Message</span>
+                  <textarea
+                    name="message"
+                    rows="5"
+                    maxlength="2000"
+                    placeholder="Example: EXAMPLE-0144 — the highlighted phrase should be..."
+                    data-i18n-placeholder="feedbackPlaceholder"
+                    required
+                  ></textarea>
+                </label>
+                <button class="primary-button" type="submit" data-i18n="sendFeedback">
+                  Send feedback
+                </button>
+              </form>
+            </article>
+          </section>
+
+          <section
+            class="view trainer-view"
+            id="trainerView"
+            aria-labelledby="trainerTitle"
+          >
+            <h1 class="sr-only" id="trainerTitle" data-i18n="navTrainer">
+              Idiom Trainer
+            </h1>
+            <iframe
+              class="trainer-frame"
+              src="./idiom-trainer.html"
+              title="Idiom Trainer — interactive quiz and flashcards"
+              loading="lazy"
+            ></iframe>
+          </section>
+
+          <section class="view" id="settingsView" aria-labelledby="settingsTitle">
+            <div class="page-intro">
+              <div class="eyebrow">
+                <span data-i18n="preferences">Preferences</span>
+                <span class="eyebrow-line"></span>
+                <span data-i18n="personalize">Personalize</span>
+              </div>
+              <h1 id="settingsTitle" data-i18n="settings">Settings</h1>
+              <p data-i18n="settingsIntro">
+                Choose the interface language and a color mode. Settings are
+                saved on this device; corpus text itself does not change.
+              </p>
+            </div>
+
+            <div class="settings-grid">
+              <article class="settings-card">
+                <div class="card-heading">
+                  <div>
+                    <span class="section-kicker" data-i18n="language">Languages</span>
+                    <h2 data-i18n="interfaceLanguage">Interface language</h2>
+                  </div>
+                </div>
+                <p class="settings-copy" data-i18n="languageCopy">
+                  This changes navigation, labels, help text, and messages. The
+                  English and Chinese corpus records remain unchanged.
+                </p>
+                <div class="language-options" role="radiogroup" aria-label="Interface language">
+                  <button class="setting-option" type="button" data-language="en" role="radio">
+                    <span class="option-title">English</span>
+                    <span class="option-copy" data-i18n="optionEnglishCopy">English interface</span>
+                  </button>
+                  <button class="setting-option" type="button" data-language="zh-CN" role="radio">
+                    <span class="option-title">简体中文</span>
+                    <span class="option-copy" data-i18n="optionSimplifiedCopy">Simplified Chinese interface</span>
+                  </button>
+                  <button class="setting-option" type="button" data-language="zh-TW" role="radio">
+                    <span class="option-title">繁體中文</span>
+                    <span class="option-copy" data-i18n="optionTraditionalCopy">Traditional Chinese interface</span>
+                  </button>
+                </div>
+              </article>
+
+              <article class="settings-card">
+                <div class="card-heading">
+                  <div>
+                    <span class="section-kicker" data-i18n="appearance">Appearance</span>
+                    <h2 data-i18n="colorMode">Color mode</h2>
+                  </div>
+                </div>
+                <p class="settings-copy" data-i18n="colorCopy">
+                  Pick a gradient theme for the interface. Your selection is
+                  retained the next time you open the site.
+                </p>
+                <div class="theme-options" role="radiogroup" aria-label="Color mode">
+                  <button class="theme-option" type="button" data-theme="yellow" role="radio">
+                    <span class="theme-swatch swatch-yellow"></span>
+                    <span>
+                      <strong data-i18n="themeYellow">Warm yellow</strong>
+                      <small data-i18n="themeYellowCopy">Current palette</small>
+                    </span>
+                  </button>
+                  <button class="theme-option" type="button" data-theme="white" role="radio">
+                    <span class="theme-swatch swatch-white"></span>
+                    <span>
+                      <strong data-i18n="themeWhite">Day white</strong>
+                      <small data-i18n="themeWhiteCopy">Bright neutral surface</small>
+                    </span>
+                  </button>
+                  <button class="theme-option" type="button" data-theme="dark" role="radio">
+                    <span class="theme-swatch swatch-dark"></span>
+                    <span>
+                      <strong data-i18n="themeDark">Night black</strong>
+                      <small data-i18n="themeDarkCopy">Low-light workspace</small>
+                    </span>
+                  </button>
+                  <button class="theme-option" type="button" data-theme="green" role="radio">
+                    <span class="theme-swatch swatch-green"></span>
+                    <span>
+                      <strong data-i18n="themeGreen">Eye-care green</strong>
+                      <small data-i18n="themeGreenCopy">Soft green gradient</small>
+                    </span>
+                  </button>
+                </div>
+              </article>
+            </div>
+
+            <p class="settings-saved" id="settingsSaved" data-i18n="settingsSaved">
+              Changes are saved automatically.
+            </p>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <div class="mobile-scrim" id="mobileScrim"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./vendor/echarts.min.js"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

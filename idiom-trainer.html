@@ -1,0 +1,1913 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff9e9" />
+    <title>Idiom Trainer | Easy As Idiom</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --primary: #a87532;
+        --primary-dark: #6e431b;
+        --primary-soft: #fff3cc;
+        --ink: #332516;
+        --muted: #796b58;
+        --line: #eadfca;
+        --surface: #ffffff;
+        --canvas: #fff9e9;
+        --success: #16845b;
+        --success-soft: #e9f8f0;
+        --danger: #c93d4f;
+        --danger-soft: #fff0f2;
+        --shadow: 0 18px 55px rgba(91, 62, 24, 0.1);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at 8% 0%, rgba(222, 184, 102, 0.18), transparent 30rem),
+          radial-gradient(circle at 100% 75%, rgba(222, 184, 102, 0.12), transparent 26rem),
+          linear-gradient(180deg, #fffdf6, var(--canvas));
+      }
+
+      button {
+        font: inherit;
+      }
+
+      button:focus-visible {
+        outline: 3px solid rgba(168, 117, 50, 0.3);
+        outline-offset: 3px;
+      }
+
+      [hidden] {
+        display: none !important;
+      }
+
+      .trainer-shell {
+        width: min(640px, 100%);
+        margin: 0 auto;
+        padding: 22px 16px 44px;
+      }
+
+      .trainer-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        margin-bottom: 18px;
+      }
+
+      .trainer-brand {
+        display: flex;
+        align-items: center;
+        gap: 11px;
+      }
+
+      .brand-mark {
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        color: #5f3c13;
+        background: linear-gradient(145deg, #fff0b8, #e5bd67);
+        border-radius: 13px;
+        box-shadow: 0 9px 22px rgba(168, 117, 50, 0.2);
+      }
+
+      .brand-mark svg {
+        width: 22px;
+        height: 22px;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.8;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      .trainer-brand h1 {
+        margin: 0;
+        font-size: 20px;
+        line-height: 1.15;
+        letter-spacing: -0.025em;
+      }
+
+      .trainer-brand p {
+        margin: 3px 0 0;
+        color: var(--muted);
+        font-size: 11px;
+      }
+
+      .corpus-count {
+        flex: 0 0 auto;
+        padding: 7px 10px;
+        color: var(--primary-dark);
+        background: var(--primary-soft);
+        border-radius: 999px;
+        font-size: 11px;
+        font-weight: 700;
+      }
+
+      .mode-tabs {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+        margin-bottom: 14px;
+        padding: 5px;
+        background: #f2e8d1;
+        border-radius: 14px;
+      }
+
+      .mode-tab {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        min-height: 42px;
+        color: #74695a;
+        background: transparent;
+        border: 0;
+        border-radius: 10px;
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+        transition:
+          color 160ms ease,
+          background 160ms ease,
+          box-shadow 160ms ease;
+      }
+
+      .mode-tab:hover {
+        color: var(--primary-dark);
+      }
+
+      .mode-tab.is-active {
+        color: var(--primary-dark);
+        background: var(--surface);
+        box-shadow: 0 3px 12px rgba(91, 62, 24, 0.09);
+      }
+
+      .mode-tab svg {
+        width: 16px;
+        height: 16px;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.9;
+      }
+
+      .trainer-card {
+        padding: clamp(20px, 4vw, 30px);
+        background: var(--surface);
+        border: 1px solid rgba(228, 214, 185, 0.96);
+        border-radius: 22px;
+        box-shadow: var(--shadow);
+        animation: card-in 260ms ease both;
+      }
+
+      @keyframes card-in {
+        from {
+          opacity: 0;
+          transform: translateY(7px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .progress-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 10px;
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 650;
+        letter-spacing: 0.03em;
+      }
+
+      .progress-head strong {
+        color: var(--primary);
+        font-size: 12px;
+      }
+
+      .progress-track {
+        height: 8px;
+        overflow: hidden;
+        margin-bottom: 27px;
+        background: #f0eadf;
+        border-radius: 999px;
+      }
+
+      .progress-fill {
+        width: 0;
+        height: 100%;
+        background: var(--primary);
+        border-radius: inherit;
+        transition: width 260ms ease;
+      }
+
+      .question-kicker {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 12px;
+        margin-bottom: 11px;
+      }
+
+      .question-number {
+        color: var(--primary);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .question-idiom {
+        margin-bottom: 11px;
+        font-size: clamp(27px, 6vw, 38px);
+        line-height: 1.12;
+        letter-spacing: -0.035em;
+      }
+
+      .example-toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 38px;
+        margin-bottom: 13px;
+        padding: 8px 12px;
+        color: var(--primary-dark);
+        background: #fffaf0;
+        border: 1px solid #dcc394;
+        border-radius: 10px;
+        font-size: 11px;
+        font-weight: 750;
+        cursor: pointer;
+        transition:
+          background 150ms ease,
+          border-color 150ms ease;
+      }
+
+      .example-toggle:hover {
+        background: var(--primary-soft);
+        border-color: #c69d58;
+      }
+
+      .example-toggle svg {
+        width: 15px;
+        height: 15px;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.8;
+      }
+
+      .blank-sentence {
+        margin-bottom: 24px;
+        padding: 16px 18px;
+        color: #50586d;
+        background: #fffaf0;
+        border-left: 4px solid var(--primary);
+        border-radius: 0 12px 12px 0;
+        font-size: 15px;
+        line-height: 1.72;
+      }
+
+      .blank-sentence strong {
+        color: var(--primary);
+        font-weight: 750;
+        letter-spacing: 0.04em;
+      }
+
+      .option-list {
+        display: grid;
+        gap: 10px;
+      }
+
+      .answer-option {
+        display: grid;
+        grid-template-columns: 30px minmax(0, 1fr);
+        align-items: start;
+        gap: 11px;
+        width: 100%;
+        min-height: 58px;
+        padding: 13px 15px;
+        color: #3f3324;
+        text-align: left;
+        background: #fff;
+        border: 1px solid #e7ddca;
+        border-radius: 13px;
+        cursor: pointer;
+        transition:
+          color 150ms ease,
+          background 150ms ease,
+          border-color 150ms ease,
+          transform 150ms ease,
+          box-shadow 150ms ease;
+      }
+
+      .answer-option:hover:not(:disabled) {
+        color: var(--primary-dark);
+        background: #fffaf0;
+        border-color: #cda869;
+        box-shadow: 0 7px 20px rgba(168, 117, 50, 0.09);
+        transform: translateY(-1px);
+      }
+
+      .answer-option:disabled {
+        cursor: default;
+      }
+
+      .option-letter {
+        display: grid;
+        place-items: center;
+        width: 29px;
+        height: 29px;
+        color: #75603f;
+        background: #f4eee2;
+        border-radius: 9px;
+        font-size: 11px;
+        font-weight: 800;
+      }
+
+      .option-text {
+        padding-top: 4px;
+        font-size: 13px;
+        line-height: 1.55;
+      }
+
+      .answer-option.is-correct {
+        color: #0f6848;
+        background: var(--success-soft);
+        border-color: #74c8a4;
+        animation: answer-reveal 220ms ease both;
+      }
+
+      .answer-option.is-correct .option-letter {
+        color: #fff;
+        background: var(--success);
+      }
+
+      .answer-option.is-wrong {
+        color: #9d2c3c;
+        background: var(--danger-soft);
+        border-color: #e89ba6;
+        animation: answer-reveal 220ms ease both;
+      }
+
+      .answer-option.is-wrong .option-letter {
+        color: #fff;
+        background: var(--danger);
+      }
+
+      @keyframes answer-reveal {
+        from {
+          opacity: 0.55;
+          transform: translateY(3px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .answer-feedback {
+        min-height: 22px;
+        margin: 17px 0 0;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.55;
+      }
+
+      .answer-feedback.is-correct {
+        color: var(--success);
+        font-weight: 700;
+      }
+
+      .answer-feedback.is-wrong {
+        color: var(--danger);
+        font-weight: 700;
+      }
+
+      .flash-progress {
+        margin-bottom: 24px;
+      }
+
+      .flashcard {
+        display: block;
+        width: 100%;
+        min-height: 320px;
+        padding: 28px 24px;
+        color: var(--ink);
+        text-align: center;
+        background:
+          linear-gradient(145deg, rgba(230, 193, 110, 0.1), transparent 48%),
+          #fffbef;
+        border: 1px solid #e5d7ba;
+        border-radius: 18px;
+        cursor: pointer;
+      }
+
+      .flashcard:hover {
+        border-color: #cbaa6e;
+      }
+
+      .flashcard-label {
+        display: block;
+        color: var(--primary);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+
+      .flashcard-idiom {
+        display: block;
+        max-width: 520px;
+        margin: 80px auto 0;
+        font-size: clamp(28px, 6vw, 40px);
+        font-weight: 740;
+        line-height: 1.2;
+        letter-spacing: -0.035em;
+      }
+
+      .flashcard-hint {
+        display: block;
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .flashcard-answer {
+        display: grid;
+        gap: 16px;
+        margin-top: 22px;
+        text-align: left;
+        animation: answer-reveal 240ms ease both;
+      }
+
+      .flashcard-answer h3 {
+        margin: 0;
+        color: var(--primary-dark);
+        font-size: 18px;
+        line-height: 1.35;
+      }
+
+      .flashcard-example {
+        margin: 0;
+        padding: 15px 17px;
+        color: #4c556b;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        font-size: 14px;
+        line-height: 1.65;
+      }
+
+      .flashcard-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+      }
+
+      .flashcard-tag {
+        padding: 5px 9px;
+        color: #66708a;
+        background: #f4eee2;
+        border-radius: 999px;
+        font-size: 10px;
+        font-weight: 650;
+        text-transform: capitalize;
+      }
+
+      .flash-controls {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 10px;
+        margin-top: 16px;
+      }
+
+      .control-button,
+      .primary-button,
+      .secondary-button {
+        min-height: 44px;
+        padding: 10px 16px;
+        border-radius: 11px;
+        font-size: 12px;
+        font-weight: 750;
+        cursor: pointer;
+      }
+
+      .control-button,
+      .secondary-button {
+        color: #6f614d;
+        background: #fff;
+        border: 1px solid #e1d6c2;
+      }
+
+      .control-button:hover:not(:disabled),
+      .secondary-button:hover {
+        color: var(--primary-dark);
+        border-color: #c9a25f;
+      }
+
+      .control-button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+
+      .primary-button {
+        color: #fff;
+        background: var(--primary);
+        border: 1px solid var(--primary);
+        box-shadow: 0 8px 20px rgba(168, 117, 50, 0.18);
+      }
+
+      .primary-button:hover {
+        background: var(--primary-dark);
+        border-color: var(--primary-dark);
+      }
+
+      .result-wrap {
+        text-align: center;
+      }
+
+      .result-icon {
+        display: grid;
+        place-items: center;
+        width: 70px;
+        height: 70px;
+        margin: 4px auto 18px;
+        color: var(--primary);
+        background: var(--primary-soft);
+        border-radius: 22px;
+      }
+
+      .result-icon svg {
+        width: 34px;
+        height: 34px;
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.8;
+      }
+
+      .result-eyebrow {
+        margin-bottom: 8px;
+        color: var(--primary);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.13em;
+        text-transform: uppercase;
+      }
+
+      .result-title {
+        margin-bottom: 8px;
+        font-size: 29px;
+        letter-spacing: -0.035em;
+      }
+
+      .result-score {
+        margin-bottom: 6px;
+        color: var(--primary);
+        font-size: 46px;
+        font-weight: 780;
+        letter-spacing: -0.05em;
+      }
+
+      .result-copy {
+        margin-bottom: 24px;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.65;
+      }
+
+      .result-actions {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 25px;
+      }
+
+      .missed-section {
+        padding-top: 20px;
+        text-align: left;
+        border-top: 1px solid var(--line);
+      }
+
+      .missed-heading {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 12px;
+      }
+
+      .missed-heading h3 {
+        margin: 0;
+        font-size: 15px;
+      }
+
+      .missed-heading span {
+        color: var(--muted);
+        font-size: 10px;
+      }
+
+      .missed-list {
+        display: grid;
+        gap: 9px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .missed-item {
+        padding: 13px 14px;
+        background: #fffaf0;
+        border: 1px solid #e8ddc8;
+        border-radius: 11px;
+      }
+
+      .missed-item strong {
+        display: block;
+        margin-bottom: 5px;
+        color: var(--ink);
+        font-size: 13px;
+      }
+
+      .missed-item span {
+        display: block;
+        color: #596177;
+        font-size: 11px;
+        line-height: 1.55;
+      }
+
+      .missed-item em {
+        display: block;
+        margin-top: 6px;
+        color: var(--muted);
+        font-size: 10px;
+        font-style: normal;
+        line-height: 1.5;
+      }
+
+      .perfect-state {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 9px;
+        padding: 17px;
+        color: var(--success);
+        background: var(--success-soft);
+        border-radius: 12px;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .load-error {
+        margin: 0;
+        padding: 18px;
+        color: var(--danger);
+        background: var(--danger-soft);
+        border-radius: 12px;
+        font-size: 13px;
+        line-height: 1.6;
+      }
+
+      @media (max-width: 520px) {
+        .trainer-shell {
+          padding: 14px 10px 30px;
+        }
+
+        .trainer-header {
+          padding: 0 4px;
+        }
+
+        .trainer-brand p {
+          display: none;
+        }
+
+        .corpus-count {
+          padding: 6px 8px;
+          font-size: 10px;
+        }
+
+        .trainer-card {
+          padding: 19px 15px;
+          border-radius: 18px;
+        }
+
+        .answer-option {
+          grid-template-columns: 27px minmax(0, 1fr);
+          gap: 9px;
+          padding: 12px;
+        }
+
+        .option-letter {
+          width: 27px;
+          height: 27px;
+        }
+
+        .flashcard {
+          min-height: 300px;
+          padding: 24px 17px;
+        }
+
+        .flashcard-idiom {
+          margin-top: 70px;
+        }
+
+        .flash-controls {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .flash-controls .control-button:first-child {
+          order: 1;
+        }
+
+        .flash-controls .control-button:last-child {
+          order: 2;
+        }
+
+        .flash-controls .secondary-button {
+          grid-column: 1 / -1;
+          order: 3;
+        }
+
+        .result-actions {
+          flex-direction: column;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="trainer-shell">
+      <header class="trainer-header">
+        <div class="trainer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z"></path>
+              <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>
+              <path d="m9 9 2 2 4-4"></path>
+            </svg>
+          </span>
+          <div>
+            <h1 data-trainer-i18n="title">Idiom Trainer</h1>
+            <p data-trainer-i18n="subtitle">Learn meaning through real examples</p>
+          </div>
+        </div>
+        <span class="corpus-count" id="corpusCount">39 idioms</span>
+      </header>
+
+      <nav class="mode-tabs" aria-label="Trainer mode" data-trainer-aria="trainerMode">
+        <button
+          class="mode-tab is-active"
+          type="button"
+          data-mode="quiz"
+          aria-selected="true"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 11.5 11 14l4-5"></path>
+            <circle cx="12" cy="12" r="9"></circle>
+          </svg>
+          <span data-trainer-i18n="quiz">Quiz</span>
+        </button>
+        <button
+          class="mode-tab"
+          type="button"
+          data-mode="flashcard"
+          aria-selected="false"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4" y="5" width="16" height="14" rx="2"></rect>
+            <path d="M8 9h8M8 13h5"></path>
+          </svg>
+          <span data-trainer-i18n="flashcards">Flashcards</span>
+        </button>
+      </nav>
+
+      <section class="trainer-card" id="quizView" aria-label="Quiz mode">
+        <div id="quizMount" aria-live="polite"></div>
+      </section>
+
+      <section class="trainer-card" id="flashcardView" aria-label="Flashcard mode" hidden>
+        <div id="flashcardMount" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script>
+      // 在此粘贴你的语料
+      const IDIOMS = [
+  {
+    "idiom": "above par",
+    "meaning": "Better than average",
+    "example": "Her performance in sales this quarter is above par, so she deserves a bonus.",
+    "exampleBlank": "Her performance in sales this quarter is _____, so she deserves a bonus.",
+    "category": "quantity_degree",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "act of god",
+    "meaning": "A natural disaster, or any similar large-scale event beyond human control",
+    "example": "There is no way to prepare for a sudden act of God like an earthquake.",
+    "exampleBlank": "There is no way to prepare for a sudden _____ like an earthquake.",
+    "category": "nature_weather",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "all things being equal",
+    "meaning": "In the event that all aspects of a situation remain the same",
+    "example": "Now, I know there are a lot of risks involved, but, other things being equal, I think we should still move ahead with the deal.",
+    "exampleBlank": "Now, I know there are a lot of risks involved, but, _____, I think we should still move ahead with the deal.",
+    "category": "other",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "an englishman's home is his castle",
+    "meaning": "One should be the sole person in control of one's home and the happenings there",
+    "example": "Good luck getting the upstairs neighbor to be quiet for once—an Englishman's home is his castle, after all.",
+    "exampleBlank": "Good luck getting the upstairs neighbor to be quiet for once—_____, after all.",
+    "category": "interpersonal",
+    "difficulty": "advanced"
+  },
+  {
+    "idiom": "around the clock",
+    "meaning": "Without stopping",
+    "example": "She worked around the clock.",
+    "exampleBlank": "She worked _____.",
+    "category": "time_space",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "at daggers drawn",
+    "meaning": "Prepared to verbally or physically fight another person or group",
+    "example": "The police have had to intervene because those rival gangs have been at daggers drawn lately.",
+    "exampleBlank": "The police have had to intervene because those rival gangs have been _____ lately.",
+    "category": "interpersonal",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "at full tilt",
+    "meaning": "As fast as something or someone can go",
+    "example": "Once Tom caught the ball, he took off at full tilt toward the end zone.",
+    "exampleBlank": "Once Tom caught the ball, he took off _____ toward the end zone.",
+    "category": "quantity_degree",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "at loggerheads",
+    "meaning": "In conflict with someone",
+    "example": "They are at loggerheads over the best way to lead the committee.",
+    "exampleBlank": "They are _____ over the best way to lead the committee.",
+    "category": "interpersonal",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "bark up the wrong tree",
+    "meaning": "To attempt or pursue a futile course of action, often by making some kind of suggestion or request",
+    "example": "If you think I'll help you cheat, you're definitely barking up the wrong tree!",
+    "exampleBlank": "If you think I'll help you cheat, you're definitely _____!",
+    "category": "action",
+    "difficulty": "advanced"
+  },
+  {
+    "idiom": "batten down the hatches",
+    "meaning": "To prepare for a challenging situation",
+    "example": "My mother-in-law is coming to town this weekend, so I better batten down the hatches.",
+    "exampleBlank": "My mother-in-law is coming to town this weekend, so I better _____.",
+    "category": "action",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "beard the lion in his den",
+    "meaning": "To confront risk or danger head on, especially for the sake of possible personal gain",
+    "example": "OK, who is going to beard the lion in his den and tell the boss that the deal isn't happening?",
+    "exampleBlank": "OK, who is going to _____ and tell the boss that the deal isn't happening?",
+    "category": "action",
+    "difficulty": "advanced"
+  },
+  {
+    "idiom": "bite off more than you can chew",
+    "meaning": "To take on more responsibility than one can handle",
+    "example": "I bit off more than I could chew when I volunteered to manage three little league teams in one season.",
+    "exampleBlank": "I _____ when I volunteered to manage three little league teams in one season.",
+    "category": "action",
+    "difficulty": "advanced"
+  },
+  {
+    "idiom": "bite the dust",
+    "meaning": "To die",
+    "example": "We were so lucky to avoid that massive accident—we might have bitten the dust!",
+    "exampleBlank": "We were so lucky to avoid that massive accident—we might have _____!",
+    "category": "other",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "bite your tongue",
+    "meaning": "To stop oneself from saying something",
+    "example": "I had to bite my tongue as my sister gushed about her new boyfriend yet again.",
+    "exampleBlank": "I had to _____ as my sister gushed about her new boyfriend yet again.",
+    "category": "communication",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "bring up the rear",
+    "meaning": "To move last in a group of people",
+    "example": "I see you three bringing up the rear. Pick up the pace!",
+    "exampleBlank": "I see you three _____. Pick up the pace!",
+    "category": "time_space",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "brownie point",
+    "meaning": "An informal and intangible mark of credit or approval",
+    "example": "You scored major brownie points with my parents for all the work you did around their back yard.",
+    "exampleBlank": "You scored major _____ with my parents for all the work you did around their back yard.",
+    "category": "interpersonal",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "bugger all",
+    "meaning": "Nothing or next to nothing.",
+    "example": "Don't ask me! I know bugger all about car engines.",
+    "exampleBlank": "Don't ask me! I know _____ about car engines.",
+    "category": "quantity_degree",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "burn rubber",
+    "meaning": "To drive extremely quickly in a rubber-wheeled vehicle",
+    "example": "Slow down! The guard's going to hear us if we burn rubber out of here!",
+    "exampleBlank": "Slow down! The guard's going to hear us if we _____ out of here!",
+    "category": "action",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "buy time",
+    "meaning": "To stall or delay in order to gain more time to do something.",
+    "example": "It's just such a big decision. What can we say to the bank to buy ourselves more time?",
+    "exampleBlank": "It's just such a big decision. What can we say to the bank to _____?",
+    "category": "time_space",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "call it a day",
+    "meaning": "To stop working for the rest of the day",
+    "example": "This package is the last one. Once we get this shipped, we can call it a day.",
+    "exampleBlank": "This package is the last one. Once we get this shipped, we can _____.",
+    "category": "action",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "charity begins at home",
+    "meaning": "One should help family and close friends before helping others",
+    "example": "When are you going to get your dear sister a job at your company? Remember, charity begins at home!",
+    "exampleBlank": "When are you going to get your dear sister a job at your company? Remember, _____!",
+    "category": "interpersonal",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "chew the cud",
+    "meaning": "To contemplate something.",
+    "example": "Sometimes you just need to stop chewing the cud and make a decision.",
+    "exampleBlank": "Sometimes you just need to stop _____ and make a decision.",
+    "category": "action",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "chuck it down",
+    "meaning": "To rain heavily and constantly.",
+    "example": "We had great weather last week, but it's been chucking it down all weekend long.",
+    "exampleBlank": "We had great weather last week, but it's been _____ all weekend long.",
+    "category": "nature_weather",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "claim to fame",
+    "meaning": "The reason why someone or something is famous or well-known.",
+    "example": "Jeff's big claim to fame is being on that reality show for one episode.",
+    "exampleBlank": "Jeff's big _____ is being on that reality show for one episode.",
+    "category": "other",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "come to a head",
+    "meaning": "To reach a point of intensity at which action must be taken",
+    "example": "The issues that you're trying to ignore in your relationship will come to a head eventually, so you might as well deal with them now.",
+    "exampleBlank": "The issues that you're trying to ignore in your relationship will _____ eventually, so you might as well deal with them now.",
+    "category": "time_space",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "come to grips with",
+    "meaning": "To begin to or make an effort to deal with a difficult situation",
+    "example": "I've tried, but I just can't come to grips with Amy, she's totally out of control!",
+    "exampleBlank": "I've tried, but I just can't _____ Amy, she's totally out of control!",
+    "category": "action",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "come to think of it",
+    "meaning": "Used when one has had a sudden realization",
+    "example": "Yeah, come to think of it, Dave was at the party, too.",
+    "exampleBlank": "Yeah, _____, Dave was at the party, too.",
+    "category": "action",
+    "difficulty": "advanced"
+  },
+  {
+    "idiom": "come unstuck",
+    "meaning": "To encounter setbacks or fail altogether",
+    "example": "Their marriage eventually came unstuck after he discovered that his wife was having an affair.",
+    "exampleBlank": "Their marriage eventually _____ after he discovered that his wife was having an affair.",
+    "category": "other",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "cool your heels",
+    "meaning": "To have to idly spend a long amount of time waiting",
+    "example": "Sorry to have you kicking your heels for so long—the doctor is ready to see you now.",
+    "exampleBlank": "Sorry to have you _____ for so long—the doctor is ready to see you now.",
+    "category": "action",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "couch potato",
+    "meaning": "A lazy individual, addicted to television-watching",
+    "example": "This week seriously wore me out, that's why I've been nothing but a couch potato all weekend!",
+    "exampleBlank": "This week seriously wore me out, that's why I've been nothing but a _____ all weekend!",
+    "category": "action",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "cross my heart",
+    "meaning": "A vow that one is being truthful",
+    "example": "Billy's the one who broke the cookie jar—cross my heart and hope to die!",
+    "exampleBlank": "Billy's the one who broke the cookie jar—_____ and hope to die!",
+    "category": "communication",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "curry favour",
+    "meaning": "Seek favor by fawning or flattery",
+    "example": "This employee is currying favor with his superordinates.",
+    "exampleBlank": "This employee is _____ with his superordinates.",
+    "category": "interpersonal",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "drown your sorrows",
+    "meaning": "To attempt to forget one's troubles through the consumption of something, typically alcohol",
+    "example": "It's not healthy to just drown your sorrows every time a girl breaks up with you. Quit drinking and try to face reality.",
+    "exampleBlank": "It's not healthy to just _____ every time a girl breaks up with you. Quit drinking and try to face reality.",
+    "category": "emotion",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "easy as pie",
+    "meaning": "Extremely easy, simple, or intuitive",
+    "example": "After so many years as an accountant, doing taxes is as easy as pie for me.",
+    "exampleBlank": "After so many years as an accountant, doing taxes is _____ for me.",
+    "category": "quantity_degree",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "fight tooth and nail",
+    "meaning": "To physically fight or resist someone or something with great ferocity",
+    "example": "She fought the guards tooth and nail as they escorted her out of the building.",
+    "exampleBlank": "She _____ as they escorted her out of the building.",
+    "category": "action",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "five-finger discount",
+    "meaning": "The act of shoplifting",
+    "example": "You're going to get caught if you keep using your five-finger discount at all of these places!",
+    "exampleBlank": "You're going to get caught if you keep using your _____ at all of these places!",
+    "category": "action",
+    "difficulty": "beginner"
+  },
+  {
+    "idiom": "for crying out loud",
+    "meaning": "An expression of frustration or surprise",
+    "example": "Mom, why are you calling this early? It's six in the morning, for crying out loud!",
+    "exampleBlank": "Mom, why are you calling this early? It's six in the morning, _____!",
+    "category": "emotion",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "for donkey's years",
+    "meaning": "For a long time",
+    "example": "I haven't been here for donkey's years—I can't believe how much the town has changed.",
+    "exampleBlank": "I haven't been here _____—I can't believe how much the town has changed.",
+    "category": "time_space",
+    "difficulty": "intermediate"
+  },
+  {
+    "idiom": "forty winks",
+    "meaning": "A nap or a brief sleep",
+    "example": "I'm going to go grab a quick forty winks before everyone starts arriving for the dinner party.",
+    "exampleBlank": "I'm going to go grab a quick _____ before everyone starts arriving for the dinner party.",
+    "category": "action",
+    "difficulty": "beginner"
+  }
+];
+
+      const TRAINER_TRANSLATIONS = {
+        en: {
+          title: "Idiom Trainer",
+          subtitle: "Learn meaning through real examples",
+          trainerMode: "Trainer mode",
+          quiz: "Quiz",
+          flashcards: "Flashcards",
+          idiomCount: "{count} idioms",
+          answered: "Answered",
+          questionOf: "Question {current} of {total}",
+          chooseMeaning: "Choose the best meaning.",
+          showExample: "Show example",
+          hideExample: "Hide example",
+          example: "Example",
+          missingIdiom: "missing idiom",
+          correctFeedback: "Correct — meaning confirmed.",
+          wrongFeedback: "Not quite. The correct meaning is highlighted.",
+          roundComplete: "Round complete",
+          resultTitle: "Your result",
+          resultSummary: "{correct} of {total} answers were correct.",
+          retry: "Try another round",
+          review: "Review these idioms",
+          revisit: "{count} to revisit",
+          perfect: "Every answer was correct. The full dataset has been completed.",
+          flashcard: "Flashcard",
+          englishIdiom: "English idiom",
+          revealHint: "Select the card to reveal the meaning and example.",
+          hideHint: "Select the card to hide the answer.",
+          revealAnswer: "Reveal answer",
+          hideAnswer: "Hide answer",
+          previous: "Previous",
+          next: "Next",
+          revealAria: "Reveal the meaning and example",
+          hideAria: "Hide the answer",
+          category: {
+            emotion: "Emotion & attitude",
+            body: "Body",
+            animal: "Animals",
+            color: "Color",
+            food: "Food",
+            action: "Action",
+            time_space: "Time & space",
+            quantity_degree: "Quantity & degree",
+            interpersonal: "Interpersonal",
+            communication: "Communication",
+            nature_weather: "Nature & weather",
+            other: "Other",
+          },
+          difficulty: {
+            beginner: "Beginner",
+            intermediate: "Intermediate",
+            advanced: "Advanced",
+          },
+        },
+        "zh-CN": {
+          title: "习语训练",
+          subtitle: "通过真实例句理解习语含义",
+          trainerMode: "训练模式",
+          quiz: "测验",
+          flashcards: "闪卡",
+          idiomCount: "{count} 条习语",
+          answered: "已答",
+          questionOf: "第 {current} 题 / 共 {total} 题",
+          chooseMeaning: "请选择最符合的含义。",
+          showExample: "显示例句",
+          hideExample: "隐藏例句",
+          example: "例句",
+          missingIdiom: "缺失的习语",
+          correctFeedback: "回答正确——已确认含义。",
+          wrongFeedback: "回答错误，正确含义已高亮显示。",
+          roundComplete: "本轮完成",
+          resultTitle: "你的成绩",
+          resultSummary: "共 {total} 题，答对 {correct} 题。",
+          retry: "再来一轮",
+          review: "复习这些习语",
+          revisit: "{count} 个待复习",
+          perfect: "全部回答正确，已完成当前语料库。",
+          flashcard: "闪卡",
+          englishIdiom: "英文习语",
+          revealHint: "点击卡片查看含义和例句。",
+          hideHint: "点击卡片隐藏答案。",
+          revealAnswer: "显示答案",
+          hideAnswer: "隐藏答案",
+          previous: "上一个",
+          next: "下一个",
+          revealAria: "显示含义和例句",
+          hideAria: "隐藏答案",
+          category: {
+            emotion: "情感态度类",
+            body: "身体部位类",
+            animal: "动物类",
+            color: "颜色类",
+            food: "食物类",
+            action: "动作行为类",
+            time_space: "时间空间类",
+            quantity_degree: "数量程度类",
+            interpersonal: "人际关系类",
+            communication: "言语交际类",
+            nature_weather: "自然天气类",
+            other: "其他",
+          },
+          difficulty: {
+            beginner: "初级",
+            intermediate: "中级",
+            advanced: "高级",
+          },
+        },
+        "zh-TW": {
+          title: "習語訓練",
+          subtitle: "透過真實例句理解習語含義",
+          trainerMode: "訓練模式",
+          quiz: "測驗",
+          flashcards: "閃卡",
+          idiomCount: "{count} 條習語",
+          answered: "已答",
+          questionOf: "第 {current} 題 / 共 {total} 題",
+          chooseMeaning: "請選擇最符合的含義。",
+          showExample: "顯示例句",
+          hideExample: "隱藏例句",
+          example: "例句",
+          missingIdiom: "缺失的習語",
+          correctFeedback: "回答正確——已確認含義。",
+          wrongFeedback: "回答錯誤，正確含義已醒目顯示。",
+          roundComplete: "本輪完成",
+          resultTitle: "你的成績",
+          resultSummary: "共 {total} 題，答對 {correct} 題。",
+          retry: "再來一輪",
+          review: "複習這些習語",
+          revisit: "{count} 個待複習",
+          perfect: "全部回答正確，已完成目前語料庫。",
+          flashcard: "閃卡",
+          englishIdiom: "英文習語",
+          revealHint: "點擊卡片查看含義和例句。",
+          hideHint: "點擊卡片隱藏答案。",
+          revealAnswer: "顯示答案",
+          hideAnswer: "隱藏答案",
+          previous: "上一個",
+          next: "下一個",
+          revealAria: "顯示含義和例句",
+          hideAria: "隱藏答案",
+          category: {
+            emotion: "情感態度類",
+            body: "身體部位類",
+            animal: "動物類",
+            color: "顏色類",
+            food: "食物類",
+            action: "動作行為類",
+            time_space: "時間空間類",
+            quantity_degree: "數量程度類",
+            interpersonal: "人際關係類",
+            communication: "言語交際類",
+            nature_weather: "自然天氣類",
+            other: "其他",
+          },
+          difficulty: {
+            beginner: "初級",
+            intermediate: "中級",
+            advanced: "高級",
+          },
+        },
+      };
+
+      const SUPPORTED_TRAINER_LANGUAGES = new Set(["en", "zh-CN", "zh-TW"]);
+
+      const SEMANTIC_STOPWORDS = new Set(
+        `
+          a an the to of in on at by for from with and or nor but as than then so
+          if whether that this these those there here it its itself they them
+          their theirs you your yours yourself yourselves we us our ours ourselves
+          he him his himself she her hers herself i me my mine myself who whom
+          whose which what whatever someone somebody something one ones all not no
+          am is are was were be been being have has had having do does did doing
+          done can could may might must shall should will would someone's
+          something's oneself another person people something's
+        `.split(/\s+/),
+      );
+
+      const NEAR_SYNONYM_GROUPS = [
+        ["at daggers drawn", "at loggerheads", "fight tooth and nail"],
+        ["burn rubber", "at full tilt"],
+        ["buy time", "cool your heels"],
+      ];
+
+      const state = {
+        language: "en",
+        mode: "quiz",
+        quiz: {
+          questions: [],
+          index: 0,
+          correct: 0,
+          missed: [],
+          answered: false,
+          resultVisible: false,
+          exampleVisible: false,
+          timer: null,
+        },
+        flashcards: {
+          items: [],
+          index: 0,
+          revealed: false,
+          initialized: false,
+        },
+      };
+
+      const elements = {
+        corpusCount: document.querySelector("#corpusCount"),
+        quizView: document.querySelector("#quizView"),
+        flashcardView: document.querySelector("#flashcardView"),
+        quizMount: document.querySelector("#quizMount"),
+        flashcardMount: document.querySelector("#flashcardMount"),
+      };
+
+      function tr(key, variables = {}) {
+        const dictionary =
+          TRAINER_TRANSLATIONS[state.language] ?? TRAINER_TRANSLATIONS.en;
+        let value =
+          dictionary[key] ?? TRAINER_TRANSLATIONS.en[key] ?? String(key);
+        for (const [name, replacement] of Object.entries(variables)) {
+          value = value.replaceAll(`{${name}}`, String(replacement));
+        }
+        return value;
+      }
+
+      function categoryLabel(category) {
+        const dictionary =
+          TRAINER_TRANSLATIONS[state.language] ?? TRAINER_TRANSLATIONS.en;
+        return dictionary.category[category] ?? category;
+      }
+
+      function difficultyLabel(difficulty) {
+        const dictionary =
+          TRAINER_TRANSLATIONS[state.language] ?? TRAINER_TRANSLATIONS.en;
+        return dictionary.difficulty[difficulty] ?? difficulty;
+      }
+
+      function initialTrainerLanguage() {
+        try {
+          if (location.protocol === "file:") return "en";
+          const preferences = JSON.parse(
+            localStorage.getItem("easy-as-idiom-preferences") || "{}",
+          );
+          return SUPPORTED_TRAINER_LANGUAGES.has(preferences.language)
+            ? preferences.language
+            : "en";
+        } catch {
+          return "en";
+        }
+      }
+
+      function applyTrainerLanguage(language) {
+        state.language = SUPPORTED_TRAINER_LANGUAGES.has(language)
+          ? language
+          : "en";
+        document.documentElement.lang = state.language;
+        document.title = `${tr("title")} | Easy As Idiom`;
+        document.querySelectorAll("[data-trainer-i18n]").forEach((element) => {
+          element.textContent = tr(element.dataset.trainerI18n);
+        });
+        document.querySelectorAll("[data-trainer-aria]").forEach((element) => {
+          element.setAttribute(
+            "aria-label",
+            tr(element.dataset.trainerAria),
+          );
+        });
+        elements.corpusCount.textContent = tr("idiomCount", {
+          count: IDIOMS.length,
+        });
+
+        if (!IDIOMS.length) return;
+        if (state.mode === "flashcard" && state.flashcards.initialized) {
+          renderFlashcard();
+        } else if (state.quiz.resultVisible) {
+          showResult();
+        } else if (
+          state.quiz.questions.length &&
+          !state.quiz.answered
+        ) {
+          renderQuiz();
+        }
+      }
+
+      function shuffle(items) {
+        const result = [...items];
+        for (let index = result.length - 1; index > 0; index -= 1) {
+          const target = Math.floor(Math.random() * (index + 1));
+          [result[index], result[target]] = [
+            result[target],
+            result[index],
+          ];
+        }
+        return result;
+      }
+
+      function normalizeMeaning(value) {
+        return String(value ?? "")
+          .toLocaleLowerCase()
+          .replace(/[^\p{L}\p{N}\s']/gu, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+      }
+
+      function semanticTokens(value) {
+        return new Set(
+          normalizeMeaning(value)
+            .split(" ")
+            .map((token) =>
+              token
+                .replace(/(?:ing|edly|ed|ly|s)$/u, "")
+                .replace(/^'+|'+$/g, ""),
+            )
+            .filter(
+              (token) =>
+                token.length > 2 && !SEMANTIC_STOPWORDS.has(token),
+            ),
+        );
+      }
+
+      function explicitNearSynonym(left, right) {
+        return NEAR_SYNONYM_GROUPS.some(
+          (group) =>
+            group.includes(left.idiom.toLocaleLowerCase()) &&
+            group.includes(right.idiom.toLocaleLowerCase()),
+        );
+      }
+
+      function areNearSynonyms(left, right) {
+        const leftMeaning = normalizeMeaning(left.meaning);
+        const rightMeaning = normalizeMeaning(right.meaning);
+        if (!leftMeaning || !rightMeaning) return false;
+        if (leftMeaning === rightMeaning) return true;
+        if (explicitNearSynonym(left, right)) return true;
+
+        const leftTokens = semanticTokens(leftMeaning);
+        const rightTokens = semanticTokens(rightMeaning);
+        if (!leftTokens.size || !rightTokens.size) return false;
+        const intersection = [...leftTokens].filter((token) =>
+          rightTokens.has(token),
+        ).length;
+        const union = new Set([...leftTokens, ...rightTokens]).size;
+        const jaccard = intersection / union;
+        const overlap = intersection / Math.min(leftTokens.size, rightTokens.size);
+        return jaccard >= 0.6 || (intersection >= 3 && overlap >= 0.82);
+      }
+
+      function pickDistractors(correctItem) {
+        const selected = [];
+        const usedMeanings = new Set([normalizeMeaning(correctItem.meaning)]);
+
+        function appendCandidates(candidates) {
+          for (const candidate of shuffle(candidates)) {
+            if (selected.length >= 3) return;
+            const normalized = normalizeMeaning(candidate.meaning);
+            if (!normalized || usedMeanings.has(normalized)) continue;
+            if (areNearSynonyms(correctItem, candidate)) continue;
+            if (
+              selected.some((distractor) =>
+                areNearSynonyms(distractor, candidate),
+              )
+            ) {
+              continue;
+            }
+            selected.push(candidate);
+            usedMeanings.add(normalized);
+          }
+        }
+
+        const others = IDIOMS.filter((item) => item !== correctItem);
+        appendCandidates(
+          others.filter((item) => item.category === correctItem.category),
+        );
+        appendCandidates(
+          others.filter((item) => item.difficulty === correctItem.difficulty),
+        );
+        appendCandidates(others);
+
+        if (selected.length < 3) {
+          throw new Error(
+            `Could not find three safe distractors for "${correctItem.idiom}".`,
+          );
+        }
+        return selected.map((item) => item.meaning);
+      }
+
+      function makeQuizQuestions() {
+        return shuffle(IDIOMS).map((item) => ({
+          item,
+          correctAnswer: item.meaning,
+          options: shuffle([item.meaning, ...pickDistractors(item)]),
+        }));
+      }
+
+      function startQuiz() {
+        if (!IDIOMS.length) {
+          elements.quizMount.innerHTML =
+            '<p class="load-error">No idioms were found in the local dataset.</p>';
+          return;
+        }
+        clearTimeout(state.quiz.timer);
+        state.quiz = {
+          questions: makeQuizQuestions(),
+          index: 0,
+          correct: 0,
+          missed: [],
+          answered: false,
+          resultVisible: false,
+          exampleVisible: false,
+          timer: null,
+        };
+        renderQuiz();
+      }
+
+      function updateQuizProgress() {
+        const total = state.quiz.questions.length;
+        const answered =
+          state.quiz.index + (state.quiz.answered ? 1 : 0);
+        const percentage = total ? (answered / total) * 100 : 0;
+        const count = document.querySelector("#quizProgressCount");
+        const fill = document.querySelector("#quizProgressFill");
+        if (count) count.textContent = `${answered} / ${total}`;
+        if (fill) fill.style.width = `${percentage}%`;
+      }
+
+      function renderQuiz() {
+        const question = state.quiz.questions[state.quiz.index];
+        if (!question) {
+          showResult();
+          return;
+        }
+        state.quiz.answered = false;
+        state.quiz.resultVisible = false;
+        state.quiz.exampleVisible = false;
+        const item = question.item;
+        const total = state.quiz.questions.length;
+        elements.quizMount.innerHTML = `
+          <div class="progress-head">
+            <span>${escapeHtml(tr("answered"))}</span>
+            <strong id="quizProgressCount">${state.quiz.index} / ${total}</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-label="Quiz progress"
+            aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${state.quiz.index}">
+            <div class="progress-fill" id="quizProgressFill"
+              style="width:${(state.quiz.index / total) * 100}%"></div>
+          </div>
+          <div class="question-kicker">
+            <span class="question-number">${escapeHtml(
+              tr("questionOf", {
+                current: state.quiz.index + 1,
+                total,
+              }),
+            )}</span>
+          </div>
+          <h2 class="question-idiom">${escapeHtml(item.idiom)}</h2>
+          <button class="example-toggle" id="exampleToggle" type="button"
+            aria-controls="blankSentence" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"></path>
+              <circle cx="12" cy="12" r="2.5"></circle>
+            </svg>
+            <span>${escapeHtml(tr("showExample"))}</span>
+          </button>
+          <p class="blank-sentence" id="blankSentence" hidden>
+            ${formatBlankSentence(item.exampleBlank)}
+          </p>
+          <div class="option-list" id="optionList" role="group" aria-label="${escapeHtml(
+            tr("chooseMeaning"),
+          )}"></div>
+          <p class="answer-feedback" id="answerFeedback">${escapeHtml(
+            tr("chooseMeaning"),
+          )}</p>
+        `;
+
+        const optionList = document.querySelector("#optionList");
+        question.options.forEach((meaning, optionIndex) => {
+          const button = document.createElement("button");
+          button.className = "answer-option";
+          button.type = "button";
+          button.dataset.answer = meaning;
+          button.innerHTML = `
+            <span class="option-letter">${String.fromCharCode(65 + optionIndex)}</span>
+            <span class="option-text">${escapeHtml(meaning)}</span>
+          `;
+          button.addEventListener("click", () => handleAnswer(button, question));
+          optionList.append(button);
+        });
+        document
+          .querySelector("#exampleToggle")
+          .addEventListener("click", toggleQuizExample);
+      }
+
+      function toggleQuizExample() {
+        state.quiz.exampleVisible = !state.quiz.exampleVisible;
+        const sentence = document.querySelector("#blankSentence");
+        const toggle = document.querySelector("#exampleToggle");
+        if (!sentence || !toggle) return;
+        sentence.hidden = !state.quiz.exampleVisible;
+        toggle.setAttribute(
+          "aria-expanded",
+          String(state.quiz.exampleVisible),
+        );
+        toggle.querySelector("span").textContent = tr(
+          state.quiz.exampleVisible ? "hideExample" : "showExample",
+        );
+      }
+
+      function formatBlankSentence(sentence) {
+        return escapeHtml(sentence).replace(
+          "_____",
+          `<strong aria-label="${escapeHtml(tr("missingIdiom"))}">_____</strong>`,
+        );
+      }
+
+      function handleAnswer(button, question) {
+        if (state.quiz.answered) return;
+        state.quiz.answered = true;
+        const chosen = button.dataset.answer;
+        const isCorrect = chosen === question.correctAnswer;
+        const buttons = [...document.querySelectorAll(".answer-option")];
+        buttons.forEach((option) => {
+          option.disabled = true;
+          if (option.dataset.answer === question.correctAnswer) {
+            option.classList.add("is-correct");
+          } else if (option === button) {
+            option.classList.add("is-wrong");
+          }
+        });
+
+        const feedback = document.querySelector("#answerFeedback");
+        if (isCorrect) {
+          state.quiz.correct += 1;
+          feedback.textContent = tr("correctFeedback");
+          feedback.className = "answer-feedback is-correct";
+        } else {
+          state.quiz.missed.push({
+            item: question.item,
+            chosenAnswer: chosen,
+          });
+          feedback.textContent = tr("wrongFeedback");
+          feedback.className = "answer-feedback is-wrong";
+        }
+
+        updateQuizProgress();
+        const progressBar = document.querySelector(".progress-track");
+        if (progressBar) {
+          progressBar.setAttribute(
+            "aria-valuenow",
+            String(state.quiz.index + 1),
+          );
+        }
+        state.quiz.timer = setTimeout(() => {
+          state.quiz.index += 1;
+          if (state.quiz.index >= state.quiz.questions.length) {
+            showResult();
+          } else {
+            renderQuiz();
+          }
+        }, 1200);
+      }
+
+      function showResult() {
+        state.quiz.resultVisible = true;
+        const total = state.quiz.questions.length;
+        const percentage = total
+          ? Math.round((state.quiz.correct / total) * 100)
+          : 0;
+        const missedHtml = state.quiz.missed.length
+          ? `
+            <section class="missed-section">
+              <div class="missed-heading">
+                <h3>${escapeHtml(tr("review"))}</h3>
+                <span>${escapeHtml(
+                  tr("revisit", { count: state.quiz.missed.length }),
+                )}</span>
+              </div>
+              <ul class="missed-list">
+                ${state.quiz.missed
+                  .map(
+                    ({ item }) => `
+                      <li class="missed-item">
+                        <strong>${escapeHtml(item.idiom)}</strong>
+                        <span>${escapeHtml(item.meaning)}</span>
+                        <em>${escapeHtml(item.example)}</em>
+                      </li>
+                    `,
+                  )
+                  .join("")}
+              </ul>
+            </section>
+          `
+          : `
+            <div class="perfect-state">
+              ${escapeHtml(tr("perfect"))}
+            </div>
+          `;
+
+        elements.quizMount.innerHTML = `
+          <div class="result-wrap">
+            <div class="result-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6 4V4a1 1 0 0 1 1-1Z"></path>
+                <path d="m9 9 2 2 4-4"></path>
+              </svg>
+            </div>
+            <p class="result-eyebrow">${escapeHtml(tr("roundComplete"))}</p>
+            <h2 class="result-title">${escapeHtml(tr("resultTitle"))}</h2>
+            <div class="result-score">${percentage}%</div>
+            <p class="result-copy">
+              ${escapeHtml(
+                tr("resultSummary", {
+                  correct: state.quiz.correct,
+                  total,
+                }),
+              )}
+            </p>
+            <div class="result-actions">
+              <button class="primary-button" type="button" id="retryQuiz">${escapeHtml(
+                tr("retry"),
+              )}</button>
+            </div>
+            ${missedHtml}
+          </div>
+        `;
+        document.querySelector("#retryQuiz").addEventListener("click", startQuiz);
+      }
+
+      function startFlashcards() {
+        state.flashcards.items = shuffle(IDIOMS);
+        state.flashcards.index = 0;
+        state.flashcards.revealed = false;
+        state.flashcards.initialized = true;
+        renderFlashcard();
+      }
+
+      function renderFlashcard() {
+        const item = state.flashcards.items[state.flashcards.index];
+        const total = state.flashcards.items.length;
+        if (!item) {
+          elements.flashcardMount.innerHTML =
+            '<p class="load-error">No flashcards are available.</p>';
+          return;
+        }
+        const revealed = state.flashcards.revealed;
+        elements.flashcardMount.innerHTML = `
+          <div class="progress-head flash-progress">
+            <span>${escapeHtml(tr("flashcard"))}</span>
+            <strong>${state.flashcards.index + 1} / ${total}</strong>
+          </div>
+          <button class="flashcard" id="flashcard" type="button"
+            aria-label="${escapeHtml(
+              revealed ? tr("hideAria") : tr("revealAria"),
+            )}">
+            <span class="flashcard-label">${escapeHtml(
+              tr("englishIdiom"),
+            )}</span>
+            <span class="flashcard-idiom">${escapeHtml(item.idiom)}</span>
+            ${
+              revealed
+                ? `
+                  <span class="flashcard-answer">
+                    <span class="flashcard-tags">
+                      <span class="flashcard-tag">${escapeHtml(
+                        categoryLabel(item.category),
+                      )}</span>
+                    </span>
+                    <h3>${escapeHtml(item.meaning)}</h3>
+                    <span class="flashcard-example">${escapeHtml(item.example)}</span>
+                    <span class="flashcard-hint">${escapeHtml(
+                      tr("hideHint"),
+                    )}</span>
+                  </span>
+                `
+                : `
+                  <span class="flashcard-hint">${escapeHtml(
+                    tr("revealHint"),
+                  )}</span>
+                `
+            }
+          </button>
+          <div class="flash-controls">
+            <button class="control-button" id="previousCard" type="button"
+              ${state.flashcards.index === 0 ? "disabled" : ""}>${escapeHtml(
+                tr("previous"),
+              )}</button>
+            <button class="secondary-button" id="flipCard" type="button">
+              ${escapeHtml(revealed ? tr("hideAnswer") : tr("revealAnswer"))}
+            </button>
+            <button class="control-button" id="nextCard" type="button"
+              ${
+                state.flashcards.index === total - 1 ? "disabled" : ""
+              }>${escapeHtml(tr("next"))}</button>
+          </div>
+        `;
+
+        document.querySelector("#flashcard").addEventListener("click", () => {
+          state.flashcards.revealed = !state.flashcards.revealed;
+          renderFlashcard();
+        });
+        document.querySelector("#flipCard").addEventListener("click", () => {
+          state.flashcards.revealed = !state.flashcards.revealed;
+          renderFlashcard();
+        });
+        document.querySelector("#previousCard").addEventListener("click", () => {
+          if (state.flashcards.index > 0) {
+            state.flashcards.index -= 1;
+            state.flashcards.revealed = false;
+            renderFlashcard();
+          }
+        });
+        document.querySelector("#nextCard").addEventListener("click", () => {
+          if (state.flashcards.index < total - 1) {
+            state.flashcards.index += 1;
+            state.flashcards.revealed = false;
+            renderFlashcard();
+          }
+        });
+      }
+
+      function switchMode(mode) {
+        state.mode = mode;
+        document.querySelectorAll(".mode-tab").forEach((tab) => {
+          const selected = tab.dataset.mode === mode;
+          tab.classList.toggle("is-active", selected);
+          tab.setAttribute("aria-selected", String(selected));
+        });
+        elements.quizView.hidden = mode !== "quiz";
+        elements.flashcardView.hidden = mode !== "flashcard";
+        if (mode === "flashcard" && !state.flashcards.initialized) {
+          startFlashcards();
+        }
+      }
+
+      function escapeHtml(value) {
+        return String(value ?? "")
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;")
+          .replaceAll('"', "&quot;")
+          .replaceAll("'", "&#039;");
+      }
+
+      document.querySelectorAll(".mode-tab").forEach((tab) => {
+        tab.addEventListener("click", () => switchMode(tab.dataset.mode));
+      });
+      window.addEventListener("message", (event) => {
+        if (event.origin !== window.location.origin) return;
+        if (event.data?.type !== "easy-as-idiom-language") return;
+        applyTrainerLanguage(event.data.language);
+      });
+      applyTrainerLanguage(initialTrainerLanguage());
+      startQuiz();
+      switchMode("quiz");
+
+      window.__IDIOM_TRAINER__ = {
+        IDIOMS,
+        state,
+        pickDistractors,
+        areNearSynonyms,
+        shuffle,
+        startQuiz,
+        startFlashcards,
+        renderQuiz,
+        showResult,
+        applyTrainerLanguage,
+      };
+    </script>
+  </body>
+</html>

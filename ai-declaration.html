@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#fff9e9" />
+    <meta
+      name="description"
+      content="AI Use Declaration for the Easy As Idiom translation project."
+    />
+    <title>AI Use Declaration | Easy As Idiom</title>
+    <link rel="icon" type="image/png" href="./assets/logo-square.png" />
+    <style>
+      :root {
+        color-scheme: light;
+        --page: #fffdf7;
+        --page-deep: #fff8e8;
+        --surface: #fffefb;
+        --surface-gold: #fff3c9;
+        --line: #e6d8bd;
+        --line-strong: #c9a86b;
+        --ink: #302519;
+        --text: #4f4437;
+        --muted: #7a6c59;
+        --accent: #754519;
+        --gold: #9a642c;
+        --gold-soft: #f2d487;
+        --rose-soft: #fff2ef;
+        --rose-line: #dfbbb2;
+        --shadow: 0 20px 60px rgba(94, 64, 26, 0.09);
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        min-width: 320px;
+        min-height: 100vh;
+        margin: 0;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 90% 0%, rgba(241, 206, 124, 0.28), transparent 30rem),
+          linear-gradient(180deg, var(--page), var(--page-deep));
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        min-height: 70px;
+        padding: 0 max(22px, calc((100vw - 1120px) / 2));
+        background: rgba(255, 253, 247, 0.92);
+        border-bottom: 1px solid rgba(177, 143, 87, 0.27);
+        backdrop-filter: blur(18px);
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--ink);
+        text-decoration: none;
+      }
+
+      .brand img {
+        width: 38px;
+        height: 38px;
+        border-radius: 11px;
+      }
+
+      .brand strong {
+        font-size: 16px;
+        letter-spacing: -0.02em;
+      }
+
+      .breadcrumb {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        margin-left: 28px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+
+      .breadcrumb a {
+        text-decoration: none;
+      }
+
+      .breadcrumb a:hover {
+        color: var(--accent);
+      }
+
+      .breadcrumb strong {
+        color: var(--ink);
+      }
+
+      .back-link {
+        margin-left: auto;
+        padding: 9px 13px;
+        color: var(--accent);
+        text-decoration: none;
+        background: var(--surface-gold);
+        border: 1px solid var(--line-strong);
+        border-radius: 9px;
+        font-size: 11px;
+        font-weight: 750;
+      }
+
+      .page-shell {
+        width: min(940px, calc(100% - 44px));
+        margin: 0 auto;
+        padding: 42px 0 80px;
+      }
+
+      .hero {
+        padding: clamp(26px, 5vw, 46px);
+        background:
+          linear-gradient(130deg, rgba(244, 216, 143, 0.7), transparent 66%),
+          var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 23px;
+        box-shadow: var(--shadow);
+      }
+
+      .hero-kicker {
+        margin: 0 0 12px;
+        color: var(--gold);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .hero h1 {
+        margin: 0;
+        color: var(--ink);
+        font-size: clamp(38px, 7vw, 62px);
+        font-weight: 760;
+        letter-spacing: -0.05em;
+        line-height: 1.03;
+      }
+
+      .course {
+        margin: 18px 0 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      .declaration-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 24px;
+      }
+
+      .declaration-meta span {
+        padding: 7px 10px;
+        color: var(--accent);
+        background: rgba(255, 255, 255, 0.64);
+        border: 1px solid rgba(153, 103, 42, 0.26);
+        border-radius: 999px;
+        font-size: 10px;
+        font-weight: 700;
+      }
+
+      .declaration-section {
+        margin-top: 20px;
+        padding: clamp(23px, 4vw, 34px);
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 19px;
+        box-shadow: 0 12px 38px rgba(94, 64, 26, 0.045);
+      }
+
+      .section-heading {
+        display: grid;
+        grid-template-columns: 36px minmax(0, 1fr);
+        align-items: center;
+        gap: 13px;
+        margin-bottom: 18px;
+        padding-bottom: 16px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .section-number {
+        display: grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        color: var(--accent);
+        background: var(--surface-gold);
+        border-radius: 9px;
+        font-size: 11px;
+        font-weight: 800;
+      }
+
+      .section-heading h2 {
+        margin: 0;
+        color: var(--ink);
+        font-size: clamp(21px, 3.2vw, 27px);
+        letter-spacing: -0.025em;
+      }
+
+      p {
+        margin-top: 0;
+      }
+
+      .body-copy {
+        margin: 0;
+        color: var(--text);
+        font-size: 14px;
+        line-height: 1.85;
+      }
+
+      .task-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 17px;
+      }
+
+      .task-card {
+        padding: 17px;
+        background: #fffaf0;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+      }
+
+      .task-card strong,
+      .review-item strong {
+        display: block;
+        margin-bottom: 7px;
+        color: var(--accent);
+        font-size: 12px;
+      }
+
+      .task-card p,
+      .review-item p {
+        margin: 0;
+        color: var(--text);
+        font-size: 12px;
+        line-height: 1.72;
+      }
+
+      .review-list {
+        display: grid;
+        gap: 11px;
+      }
+
+      .review-item {
+        display: grid;
+        grid-template-columns: 22px minmax(0, 1fr);
+        gap: 11px;
+        padding: 4px 0;
+      }
+
+      .review-check {
+        display: grid;
+        place-items: center;
+        width: 22px;
+        height: 22px;
+        color: #fff;
+        background: var(--accent);
+        border-radius: 7px;
+        font-size: 11px;
+        font-weight: 800;
+      }
+
+      .prompt-label {
+        margin-bottom: 9px;
+        color: var(--gold);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .prompt-block {
+        margin: 0;
+        padding: 18px 20px;
+        color: var(--ink);
+        background: #fff8e8;
+        border: 1px solid #dfc17e;
+        border-left: 5px solid var(--gold);
+        border-radius: 0 13px 13px 0;
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 14px;
+        line-height: 1.8;
+      }
+
+      .error-note {
+        padding: 19px 20px;
+        color: #6d342f;
+        background: var(--rose-soft);
+        border: 1px solid var(--rose-line);
+        border-radius: 13px;
+        font-size: 14px;
+        line-height: 1.82;
+      }
+
+      .page-footer {
+        margin-top: 30px;
+        padding-top: 20px;
+        color: var(--muted);
+        text-align: center;
+        border-top: 1px solid var(--line);
+        font-size: 10px;
+      }
+
+      @media (max-width: 680px) {
+        .site-header {
+          min-height: 62px;
+          padding: 0 14px;
+        }
+
+        .brand img {
+          width: 34px;
+          height: 34px;
+        }
+
+        .breadcrumb {
+          display: none;
+        }
+
+        .back-link {
+          padding: 8px 10px;
+          font-size: 10px;
+        }
+
+        .page-shell {
+          width: calc(100% - 20px);
+          padding: 20px 0 50px;
+        }
+
+        .hero,
+        .declaration-section {
+          border-radius: 16px;
+        }
+
+        .hero h1 {
+          font-size: 40px;
+        }
+
+        .task-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html">
+        <img src="./assets/logo-square.png" alt="" width="38" height="38" />
+        <strong>Easy As Idiom</strong>
+      </a>
+      <div class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./index.html">Easy As Idiom</a>
+        <span>/</span>
+        <a href="./index.html#project">Project &amp; Feedback</a>
+        <span>/</span>
+        <strong>AI Use Declaration</strong>
+      </div>
+      <a class="back-link" href="./index.html#project">Back to project</a>
+    </header>
+
+    <main class="page-shell">
+      <header class="hero">
+        <p class="hero-kicker">Project documentation · AI transparency</p>
+        <h1>AI Use Declaration</h1>
+        <p class="course">
+          Course: 2026R1 Translation Technology in the Age of AI
+        </p>
+        <div class="declaration-meta" aria-label="Declaration overview">
+          <span>AI agent: DeepSeek V4.1 Flash</span>
+          <span>Human-reviewed corpus annotations</span>
+          <span>Hand-checked website functions</span>
+        </div>
+      </header>
+
+      <section class="declaration-section" id="tools">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <h2>AI Tools and Underlying LLM</h2>
+        </div>
+        <p class="body-copy">
+          I used DeepSeek V4.1 Flash as my AI agent for this project.
+        </p>
+      </section>
+
+      <section class="declaration-section" id="ai-tasks">
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <h2>What I Asked AI to Do</h2>
+        </div>
+        <p class="body-copy">
+          I directed DeepSeek V4.1 Flash to do the following tasks:
+        </p>
+        <div class="task-grid">
+          <article class="task-card">
+            <strong>Data cleaning</strong>
+            <p>
+              Extract, deduplicate, and normalise the sampled entries into the
+              required JSON format (source_text, target_text, source, category,
+              human_checked, plus optional fields such as unit and key_term).
+            </p>
+          </article>
+          <article class="task-card">
+            <strong>Coding</strong>
+            <p>
+              Build the static website (HTML, CSS, JavaScript) including the
+              search function, filters, data visualisations, the bilingual
+              interface switch, and the URL state management.
+            </p>
+          </article>
+          <article class="task-card">
+            <strong>Drafting</strong>
+            <p>
+              Produce a first draft of the codebook and a first draft of parts
+              of the learning report.
+            </p>
+          </article>
+          <article class="task-card">
+            <strong>Annotation assistance</strong>
+            <p>
+              Label each entry with a proposed translation strategy category,
+              which I then reviewed myself.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="declaration-section" id="manual-work">
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <h2>What I Did Myself and Checked by Hand</h2>
+        </div>
+        <div class="review-list">
+          <article class="review-item">
+            <span class="review-check" aria-hidden="true">✓</span>
+            <div>
+              <strong>Codebook</strong>
+              <p>
+                I rewrote the definitions in my own words, revised the decision
+                rules after testing them on the first 25 entries, and kept a
+                change log.
+              </p>
+            </div>
+          </article>
+          <article class="review-item">
+            <span class="review-check" aria-hidden="true">✓</span>
+            <div>
+              <strong>Annotation</strong>
+              <p>
+                I reviewed the translation-strategy label of every entry in the
+                corpus and corrected any mislabels.
+              </p>
+            </div>
+          </article>
+          <article class="review-item">
+            <span class="review-check" aria-hidden="true">✓</span>
+            <div>
+              <strong>Website checking</strong>
+              <p>
+                I tested the search, filters, linked visualisations, and
+                bilingual switch, and compared every chart's numbers against
+                the data grid under the same filters.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="declaration-section" id="prompts">
+        <div class="section-heading">
+          <span class="section-number">04</span>
+          <h2>Example Prompts That Worked Well</h2>
+        </div>
+        <p class="prompt-label">Prompt (data cleaning)</p>
+        <blockquote class="prompt-block">
+          "I have a JSON file of 600 subtitle sentence pairs sampled from
+          OpenSubtitles 2024 (en-zh_CN). Clean it: remove entries where either
+          side is empty, remove exact duplicates, normalise whitespace and
+          full-width/half-width punctuation, and output a JSON array with the
+          fields source_text, target_text, source, category, human_checked. Do
+          not invent or change any text. Show me the number of entries before
+          and after cleaning."
+        </blockquote>
+      </section>
+
+      <section class="declaration-section" id="ai-error">
+        <div class="section-heading">
+          <span class="section-number">05</span>
+          <h2>One Thing AI Got Wrong and How I Noticed</h2>
+        </div>
+        <p class="error-note">
+          AI mislabelled image-substitution entries as free translation because
+          I did not supply it with Chinese idioms. Apart from obvious ones like
+          chengyu, it could not recognise some three-character idiomatic Chinese
+          expressions. I re-checked each entry against the "framework retained
+          or not" rule in my codebook, corrected them, and added a boundary-case
+          example distinguishing the two categories.
+        </p>
+      </section>
+
+      <footer class="page-footer">
+        Easy As Idiom · AI Use Declaration
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,2715 @@
+{
+  "meta": {
+    "totalIdioms": 177,
+    "totalExamples": 603,
+    "structureOrder": [
+      "动词短语型",
+      "介词短语型",
+      "名词短语型",
+      "形容词短语型",
+      "从句/句子型",
+      "其他/无法归入上述类型"
+    ],
+    "semanticOrder": [
+      "情感态度类",
+      "身体部位类",
+      "动物类",
+      "颜色类",
+      "食物类",
+      "动作行为类",
+      "时间空间类",
+      "数量程度类",
+      "人际关系类",
+      "言语交际类",
+      "自然天气类",
+      "其他类"
+    ]
+  },
+  "detail": [
+    {
+      "number": 1,
+      "englishIdiom": "above par",
+      "chineseMeaning": "高于一般水平；优于标准",
+      "structureType": "介词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 above 开头，按固定形式归介词短语型；常作表语。"
+    },
+    {
+      "number": 2,
+      "englishIdiom": "act of god",
+      "chineseMeaning": "无法预见或控制的自然事件；不可抗力",
+      "structureType": "名词短语型",
+      "semanticCategory": "自然天气类",
+      "exampleCount": 5,
+      "note": "结构依据：以名词 act 为中心，由 of God 后置修饰。 语义备注：次类：其他（不可抗力事件）。"
+    },
+    {
+      "number": 3,
+      "englishIdiom": "all things being equal",
+      "chineseMeaning": "在其他条件相同的情况下",
+      "structureType": "从句/句子型",
+      "semanticCategory": "其他类",
+      "exampleCount": 2,
+      "note": "结构依据：all things 加分词 being equal，构成独立结构，功能近条件从句。 语义备注：次类：条件关系。"
+    },
+    {
+      "number": 4,
+      "englishIdiom": "an englishman's home is his castle",
+      "chineseMeaning": "家是个人不可侵犯的私人领地",
+      "structureType": "从句/句子型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 1,
+      "note": "结构依据：含完整主语和谓语，是固定格言句。 语义备注：次类：空间边界。"
+    },
+    {
+      "number": 5,
+      "englishIdiom": "around the clock",
+      "chineseMeaning": "昼夜不停地",
+      "structureType": "介词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 4,
+      "note": "结构依据：由介词 around 开头，构成固定时间状语。"
+    },
+    {
+      "number": 6,
+      "englishIdiom": "at daggers drawn",
+      "chineseMeaning": "彼此敌对、剑拔弩张",
+      "structureType": "介词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 1,
+      "note": "结构依据：由介词 at 开头，构成固定状态短语。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 7,
+      "englishIdiom": "at full tilt",
+      "chineseMeaning": "以最高速度或最大力度",
+      "structureType": "介词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 2,
+      "note": "结构依据：由介词 at 开头，构成固定方式状语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 8,
+      "englishIdiom": "at loggerheads",
+      "chineseMeaning": "意见严重不合",
+      "structureType": "介词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 at 开头，构成固定状态短语。 语义备注：次类：言语交际。"
+    },
+    {
+      "number": 9,
+      "englishIdiom": "bark up the wrong tree",
+      "chineseMeaning": "找错对象或采用错误方向",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 bark 为核心，带方向和宾语补足成分。 语义备注：次类：判断。"
+    },
+    {
+      "number": 10,
+      "englishIdiom": "batten down the hatches",
+      "chineseMeaning": "做好应对困难的准备",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 batten 为核心，带方向和宾语。 语义备注：次类：自然天气。"
+    },
+    {
+      "number": 11,
+      "englishIdiom": "beard the lion in his den",
+      "chineseMeaning": "冒险当面挑战强者",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 beard 为核心，带宾语和地点状语。 语义备注：次类：人际关系。"
+    },
+    {
+      "number": 12,
+      "englishIdiom": "beside yourself",
+      "chineseMeaning": "情绪极度激动，难以自控",
+      "structureType": "介词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 2,
+      "note": "结构依据：由介词 beside 开头，构成固定表语短语。"
+    },
+    {
+      "number": 13,
+      "englishIdiom": "bite off more than you can chew",
+      "chineseMeaning": "承担超出自身能力的任务",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 bite 为核心，含比较补足结构。 语义备注：次类：数量程度。"
+    },
+    {
+      "number": 14,
+      "englishIdiom": "bite the dust",
+      "chineseMeaning": "失败、死亡或被淘汰",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 bite 为核心，带固定宾语。 语义备注：次类：结果状态。"
+    },
+    {
+      "number": 15,
+      "englishIdiom": "bite your tongue",
+      "chineseMeaning": "强忍不言",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 bite 为核心，带固定宾语。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 16,
+      "englishIdiom": "bits and bobs",
+      "chineseMeaning": "各种零碎物品",
+      "structureType": "名词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 2,
+      "note": "结构依据：以并列名词 bits 和 bobs 为中心。 语义备注：次类：数量程度。"
+    },
+    {
+      "number": 17,
+      "englishIdiom": "bring up the rear",
+      "chineseMeaning": "走在队尾、殿后",
+      "structureType": "动词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 bring 为核心，带方向和宾语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 18,
+      "englishIdiom": "brownie point",
+      "chineseMeaning": "为讨好他人而获得的印象分",
+      "structureType": "名词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 2,
+      "note": "结构依据：以名词 point 为中心，由 brownie 前置修饰。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 19,
+      "englishIdiom": "bugger all",
+      "chineseMeaning": "什么都没有",
+      "structureType": "名词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 2,
+      "note": "结构依据：以量词性中心 all 构成固定名词性短语。"
+    },
+    {
+      "number": 20,
+      "englishIdiom": "bundle of joy",
+      "chineseMeaning": "给人带来欢乐的人，常指婴儿",
+      "structureType": "名词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 3,
+      "note": "结构依据：以名词 bundle 为中心，由 of joy 后置修饰。 语义备注：次类：人际关系。"
+    },
+    {
+      "number": 21,
+      "englishIdiom": "burn rubber",
+      "chineseMeaning": "快速驾车离开",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 burn 为核心，带固定宾语。"
+    },
+    {
+      "number": 22,
+      "englishIdiom": "buy time",
+      "chineseMeaning": "拖延时间",
+      "structureType": "动词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 buy 为核心，带抽象宾语。"
+    },
+    {
+      "number": 23,
+      "englishIdiom": "call it a day",
+      "chineseMeaning": "结束当天工作或活动",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 call 为核心，带形式宾语和补足语。 语义备注：次类：时间。"
+    },
+    {
+      "number": 24,
+      "englishIdiom": "charity begins at home",
+      "chineseMeaning": "应先照顾自己的家人和身边人",
+      "structureType": "从句/句子型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 4,
+      "note": "结构依据：含主语 charity 和谓语 begins，是固定格言句。 语义备注：次类：道德态度。"
+    },
+    {
+      "number": 25,
+      "englishIdiom": "chew the cud",
+      "chineseMeaning": "反复思考",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 chew 为核心，带固定宾语。 语义备注：次类：认知。"
+    },
+    {
+      "number": 26,
+      "englishIdiom": "chuck it down",
+      "chineseMeaning": "下倾盆大雨",
+      "structureType": "动词短语型",
+      "semanticCategory": "自然天气类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 chuck 为核心，含天气形式主语结构。"
+    },
+    {
+      "number": 27,
+      "englishIdiom": "claim to fame",
+      "chineseMeaning": "使人成名的事物或成就",
+      "structureType": "名词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 3,
+      "note": "结构依据：以名词 claim 为中心，由 to fame 后置修饰。 语义备注：次类：社会声望。"
+    },
+    {
+      "number": 28,
+      "englishIdiom": "come of age",
+      "chineseMeaning": "成年或发展成熟",
+      "structureType": "动词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 come 为核心，由 of age 补足。 语义备注：次类：成长状态。"
+    },
+    {
+      "number": 29,
+      "englishIdiom": "come to a head",
+      "chineseMeaning": "事态发展到关键或危急阶段",
+      "structureType": "动词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 come 为核心，带固定介词补足语。 语义备注：次类：事件阶段。"
+    },
+    {
+      "number": 30,
+      "englishIdiom": "come to grips with",
+      "chineseMeaning": "开始认真理解或应对",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 come 为核心，带固定介词补足语。 语义备注：次类：认知。"
+    },
+    {
+      "number": 31,
+      "englishIdiom": "come to terms with",
+      "chineseMeaning": "逐渐接受或适应",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 come 为核心，带固定介词补足语。 语义备注：次类：认知。"
+    },
+    {
+      "number": 32,
+      "englishIdiom": "come to think of it",
+      "chineseMeaning": "经回想；想起来",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 come 为核心，含不定式和介词补足语。 语义备注：次类：认知。"
+    },
+    {
+      "number": 33,
+      "englishIdiom": "come unstuck",
+      "chineseMeaning": "计划失败或遇到麻烦",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 come 为核心，带状态补足语。 语义备注：次类：失败状态。"
+    },
+    {
+      "number": 34,
+      "englishIdiom": "cool your heels",
+      "chineseMeaning": "被迫等待",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 cool 为核心，带固定宾语。 语义备注：次类：时间。"
+    },
+    {
+      "number": 35,
+      "englishIdiom": "cop a plea",
+      "chineseMeaning": "认罪以换取较轻处罚",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 cop 为核心，带法律语境宾语。 语义备注：次类：法律行为。"
+    },
+    {
+      "number": 36,
+      "englishIdiom": "couch potato",
+      "chineseMeaning": "久坐不动、常看电视的人",
+      "structureType": "名词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：以名词 potato 为中心，由 couch 前置修饰。 语义备注：次类：身体状态。"
+    },
+    {
+      "number": 37,
+      "englishIdiom": "cross my heart",
+      "chineseMeaning": "郑重发誓",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 cross 为核心，带所有格和宾语。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 38,
+      "englishIdiom": "crystal clear",
+      "chineseMeaning": "非常清楚明确",
+      "structureType": "形容词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 4,
+      "note": "结构依据：由形容词性补语 clear 与强调语 crystal 构成。 语义备注：次类：认知。"
+    },
+    {
+      "number": 39,
+      "englishIdiom": "curry favour",
+      "chineseMeaning": "讨好、逢迎以获取好处",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 curry 为核心，带固定宾语。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 40,
+      "englishIdiom": "daylight robbery",
+      "chineseMeaning": "明目张胆的敲诈或高价",
+      "structureType": "名词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以名词 robbery 为中心，由 daylight 前置修饰。 语义备注：次类：不公平交易。"
+    },
+    {
+      "number": 41,
+      "englishIdiom": "dead wood",
+      "chineseMeaning": "无用的人或物",
+      "structureType": "名词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 4,
+      "note": "结构依据：以名词 wood 为中心，由 dead 前置修饰。 语义备注：次类：人物或事物状态。"
+    },
+    {
+      "number": 42,
+      "englishIdiom": "do a runner",
+      "chineseMeaning": "逃跑",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 do 为核心，带固定宾语。"
+    },
+    {
+      "number": 43,
+      "englishIdiom": "do the right thing",
+      "chineseMeaning": "做合乎道德的正确之事",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 do 为核心，带限定宾语。 语义备注：次类：道德行为。"
+    },
+    {
+      "number": 44,
+      "englishIdiom": "dog in the manger",
+      "chineseMeaning": "自己不用也不让别人用的人",
+      "structureType": "名词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 5,
+      "note": "结构依据：以名词 dog 为中心，由地点短语后置修饰。"
+    },
+    {
+      "number": 45,
+      "englishIdiom": "don't hold your breath",
+      "chineseMeaning": "不要抱太大期望",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 3,
+      "note": "结构依据：以否定的动词 hold 为核心，是固定祈使动词短语。 语义备注：次类：言语交际。"
+    },
+    {
+      "number": 46,
+      "englishIdiom": "drop a hint",
+      "chineseMeaning": "暗示",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 drop 为核心，带固定宾语。"
+    },
+    {
+      "number": 47,
+      "englishIdiom": "drop the ball",
+      "chineseMeaning": "犯错或未能尽责",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 drop 为核心，带固定宾语。 语义备注：次类：责任。"
+    },
+    {
+      "number": 48,
+      "englishIdiom": "drown your sorrows",
+      "chineseMeaning": "借酒消愁",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 6,
+      "note": "结构依据：以动词 drown 为核心，带所有格和宾语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 49,
+      "englishIdiom": "drunk as a lord",
+      "chineseMeaning": "烂醉如泥",
+      "structureType": "形容词短语型",
+      "semanticCategory": "身体部位类",
+      "exampleCount": 2,
+      "note": "结构依据：由形容词 drunk 和比较补充 as a lord 构成。 语义备注：次类：数量程度。"
+    },
+    {
+      "number": 50,
+      "englishIdiom": "easy as pie",
+      "chineseMeaning": "非常容易",
+      "structureType": "形容词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 5,
+      "note": "结构依据：由形容词 easy 和比较补充 as pie 构成。"
+    },
+    {
+      "number": 51,
+      "englishIdiom": "feast or famine",
+      "chineseMeaning": "要么极多要么极少",
+      "structureType": "名词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 2,
+      "note": "结构依据：由两个对立名词 feast 和 famine 构成并列短语。"
+    },
+    {
+      "number": 52,
+      "englishIdiom": "fight tooth and nail",
+      "chineseMeaning": "竭尽全力抗争",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 fight 为核心，含方式状语。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 53,
+      "englishIdiom": "fish in troubled waters",
+      "chineseMeaning": "乘乱谋取私利",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 fish 为核心，带地点状语。 语义备注：次类：人际关系。"
+    },
+    {
+      "number": 54,
+      "englishIdiom": "five-finger discount",
+      "chineseMeaning": "偷窃；顺手牵羊",
+      "structureType": "名词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 3,
+      "note": "结构依据：以名词 discount 为中心，由复合修饰语前置。"
+    },
+    {
+      "number": 55,
+      "englishIdiom": "food for thought",
+      "chineseMeaning": "值得思考的观点",
+      "structureType": "名词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 5,
+      "note": "结构依据：以名词 food 为中心，由 of thought 后置修饰。 语义备注：次类：认知。"
+    },
+    {
+      "number": 56,
+      "englishIdiom": "for crying out loud",
+      "chineseMeaning": "表示恼怒、惊讶或恳求的感叹",
+      "structureType": "介词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：由介词 for 开头，构成固定感叹性短语。 语义备注：次类：言语交际。"
+    },
+    {
+      "number": 57,
+      "englishIdiom": "for donkey's years",
+      "chineseMeaning": "很长时间",
+      "structureType": "介词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 for 开头，构成固定时间短语。"
+    },
+    {
+      "number": 58,
+      "englishIdiom": "forty winks",
+      "chineseMeaning": "小睡",
+      "structureType": "名词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：以数词修饰名词 winks，构成固定名词短语。"
+    },
+    {
+      "number": 59,
+      "englishIdiom": "from scratch",
+      "chineseMeaning": "从零开始",
+      "structureType": "介词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 from 开头，构成固定起点状语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 60,
+      "englishIdiom": "get a life",
+      "chineseMeaning": "去充实生活，别把精力耗在无聊事上",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 get 为核心，带固定宾语。 语义备注：次类：言语交际。"
+    },
+    {
+      "number": 61,
+      "englishIdiom": "get someone's goat",
+      "chineseMeaning": "惹恼某人",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 get 为核心，带所有格宾语和固定补语。"
+    },
+    {
+      "number": 62,
+      "englishIdiom": "get wind of",
+      "chineseMeaning": "听说；得知消息",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 get 为核心，带固定宾语。"
+    },
+    {
+      "number": 63,
+      "englishIdiom": "give as good as you get",
+      "chineseMeaning": "以同等力度回击",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 give 为核心，含比较回指结构。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 64,
+      "englishIdiom": "give someone the creeps",
+      "chineseMeaning": "使人毛骨悚然",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 give 为核心，带双宾语。"
+    },
+    {
+      "number": 65,
+      "englishIdiom": "give something a miss",
+      "chineseMeaning": "决定不做某事",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 give 为核心，带形式宾语和补足语。"
+    },
+    {
+      "number": 66,
+      "englishIdiom": "go all the way",
+      "chineseMeaning": "坚持到底；也可指发生性关系",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 go 为核心，带路径补足语。 语义备注：次类：程度。"
+    },
+    {
+      "number": 67,
+      "englishIdiom": "go ballistic",
+      "chineseMeaning": "勃然大怒",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 go 为核心，带状态补足语。"
+    },
+    {
+      "number": 68,
+      "englishIdiom": "go dutch",
+      "chineseMeaning": "各自付费",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 go 为核心，带专名补足语。 语义备注：次类：金钱行为。"
+    },
+    {
+      "number": 69,
+      "englishIdiom": "go native",
+      "chineseMeaning": "融入当地文化或立场",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 go 为核心，带状态补足语。 语义备注：次类：文化行为。"
+    },
+    {
+      "number": 70,
+      "englishIdiom": "green light",
+      "chineseMeaning": "批准；允许继续",
+      "structureType": "名词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 2,
+      "note": "结构依据：以名词 light 为中心，由 green 前置修饰。 语义备注：次类：决策。"
+    },
+    {
+      "number": 71,
+      "englishIdiom": "hand to mouth",
+      "chineseMeaning": "收入仅够维持生活",
+      "structureType": "其他/无法归入上述类型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 5,
+      "note": "结构依据：固定方式状语式短语，不属于前五类。 语义备注：次类：经济状况。"
+    },
+    {
+      "number": 72,
+      "englishIdiom": "hard cheese",
+      "chineseMeaning": "倒霉；不走运",
+      "structureType": "名词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 2,
+      "note": "结构依据：以名词 cheese 为中心，整体作固定感叹语。"
+    },
+    {
+      "number": 73,
+      "englishIdiom": "have a bash",
+      "chineseMeaning": "尝试一下",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 have 为核心，带固定宾语。"
+    },
+    {
+      "number": 74,
+      "englishIdiom": "have a tiger by the tail",
+      "chineseMeaning": "陷入骑虎难下、难以摆脱的局面",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 have 为核心，带所有格和宾语。 语义备注：次类：处境。"
+    },
+    {
+      "number": 75,
+      "englishIdiom": "have been around",
+      "chineseMeaning": "阅历丰富；见多识广",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 have 为核心，由 been around 构成完成体。 语义备注：次类：经验状态。"
+    },
+    {
+      "number": 76,
+      "englishIdiom": "have it easy",
+      "chineseMeaning": "生活轻松，少受困难",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 have 为核心，带形式宾语和补语。 语义备注：次类：生活状态。"
+    },
+    {
+      "number": 77,
+      "englishIdiom": "heart and soul",
+      "chineseMeaning": "全心全意地",
+      "structureType": "名词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 2,
+      "note": "结构依据：由并列名词 heart 和 soul 构成。"
+    },
+    {
+      "number": 78,
+      "englishIdiom": "high and dry",
+      "chineseMeaning": "陷入孤立无援的困境",
+      "structureType": "形容词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 2,
+      "note": "结构依据：由并列形容词 high 和 dry 构成表语短语。 语义备注：次类：处境。"
+    },
+    {
+      "number": 79,
+      "englishIdiom": "hit the hay",
+      "chineseMeaning": "去睡觉",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 hit 为核心，带固定宾语。"
+    },
+    {
+      "number": 80,
+      "englishIdiom": "hit the headlines",
+      "chineseMeaning": "成为新闻头条",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 hit 为核心，带固定宾语。 语义备注：次类：媒体。"
+    },
+    {
+      "number": 81,
+      "englishIdiom": "hit the nail on the head",
+      "chineseMeaning": "说得或做得完全正确",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 hit 为核心，带所有格和宾语。 语义备注：次类：认知。"
+    },
+    {
+      "number": 82,
+      "englishIdiom": "hold the fort",
+      "chineseMeaning": "临时守着岗位或局面",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 hold 为核心，带固定宾语。 语义备注：次类：责任。"
+    },
+    {
+      "number": 83,
+      "englishIdiom": "hold your tongue",
+      "chineseMeaning": "保持沉默",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 hold 为核心，带所有格和宾语。"
+    },
+    {
+      "number": 84,
+      "englishIdiom": "in bed with",
+      "chineseMeaning": "与某人勾结或关系密切",
+      "structureType": "介词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 4,
+      "note": "结构依据：由介词 in 开头，带固定补足语。"
+    },
+    {
+      "number": 85,
+      "englishIdiom": "in black and white",
+      "chineseMeaning": "以书面形式明确记录",
+      "structureType": "介词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 in 开头，构成固定方式状语。"
+    },
+    {
+      "number": 86,
+      "englishIdiom": "in hot water",
+      "chineseMeaning": "陷入麻烦",
+      "structureType": "介词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 2,
+      "note": "结构依据：由介词 in 开头，构成固定状态短语。 语义备注：次类：处境。"
+    },
+    {
+      "number": 87,
+      "englishIdiom": "in someone's pocket",
+      "chineseMeaning": "受某人控制或被收买",
+      "structureType": "介词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 1,
+      "note": "结构依据：由介词 in 开头，构成固定状态短语。 语义备注：次类：权力。"
+    },
+    {
+      "number": 88,
+      "englishIdiom": "in the dock",
+      "chineseMeaning": "受审；处于被指控地位",
+      "structureType": "介词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 2,
+      "note": "结构依据：由介词 in 开头，构成固定地点状态短语。 语义备注：次类：法律处境。"
+    },
+    {
+      "number": 89,
+      "englishIdiom": "in the fast lane",
+      "chineseMeaning": "过着快节奏、刺激的生活",
+      "structureType": "介词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 in 开头，构成固定生活状态短语。 语义备注：次类：生活方式。"
+    },
+    {
+      "number": 90,
+      "englishIdiom": "keep a lid on",
+      "chineseMeaning": "控制、隐瞒或压制某事",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 keep 为核心，带固定宾语和补足语。 语义备注：次类：言语交际。"
+    },
+    {
+      "number": 91,
+      "englishIdiom": "keep body and soul together",
+      "chineseMeaning": "勉强维持生存",
+      "structureType": "动词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 keep 为核心，带并列宾语。 语义备注：次类：经济状况。"
+    },
+    {
+      "number": 92,
+      "englishIdiom": "keep tabs on",
+      "chineseMeaning": "监视或持续关注",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 6,
+      "note": "结构依据：以动词 keep 为核心，带固定宾语。 语义备注：次类：认知。"
+    },
+    {
+      "number": 93,
+      "englishIdiom": "keep the wolf from the door",
+      "chineseMeaning": "勉强度日，维持基本生计",
+      "structureType": "动词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 keep 为核心，带固定宾语和地点补足语。 语义备注：次类：经济状况。"
+    },
+    {
+      "number": 94,
+      "englishIdiom": "keep your pecker up",
+      "chineseMeaning": "保持勇气和乐观",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 keep 为核心，带所有格和宾语补足语。"
+    },
+    {
+      "number": 95,
+      "englishIdiom": "kick up a fuss",
+      "chineseMeaning": "大吵大闹，制造麻烦",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 6,
+      "note": "结构依据：以动词 kick 为核心，带固定宾语。 语义备注：次类：言语交际。"
+    },
+    {
+      "number": 96,
+      "englishIdiom": "kick up your heels",
+      "chineseMeaning": "尽情放松玩乐",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 kick 为核心，带所有格和宾语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 97,
+      "englishIdiom": "kicking and screaming",
+      "chineseMeaning": "极不情愿地被拖着做某事",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：以并列动词 kick 和 scream 的分词形式为核心，整体作状语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 98,
+      "englishIdiom": "kill the goose that lays the golden eggs",
+      "chineseMeaning": "毁掉能持续带来利益的东西",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 kill 为核心，带长宾语和关系从句。 语义备注：次类：利益。"
+    },
+    {
+      "number": 99,
+      "englishIdiom": "kiss and make up",
+      "chineseMeaning": "和解；言归于好",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 3,
+      "note": "结构依据：以并列动词 kiss 和 make up 为核心。"
+    },
+    {
+      "number": 100,
+      "englishIdiom": "know your onions",
+      "chineseMeaning": "精通本行",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 know 为核心，带所有格和固定宾语。 语义备注：次类：能力状态。"
+    },
+    {
+      "number": 101,
+      "englishIdiom": "land of nod",
+      "chineseMeaning": "睡乡；睡眠",
+      "structureType": "名词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 2,
+      "note": "结构依据：以名词 land 为中心，由地名性 Nod 后置修饰。"
+    },
+    {
+      "number": 102,
+      "englishIdiom": "left and right",
+      "chineseMeaning": "到处；大量地",
+      "structureType": "其他/无法归入上述类型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 5,
+      "note": "结构依据：两个方向名词并列构成固定方式状语。 语义备注：次类：空间。"
+    },
+    {
+      "number": 103,
+      "englishIdiom": "lend a hand",
+      "chineseMeaning": "帮助",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 lend 为核心，带固定宾语。"
+    },
+    {
+      "number": 104,
+      "englishIdiom": "lend an ear",
+      "chineseMeaning": "倾听",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 lend 为核心，带固定宾语。 语义备注：次类：人际关系。"
+    },
+    {
+      "number": 105,
+      "englishIdiom": "let your hair down",
+      "chineseMeaning": "放松、不拘束",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 let 为核心，带所有格和宾语补足语。"
+    },
+    {
+      "number": 106,
+      "englishIdiom": "lose heart",
+      "chineseMeaning": "失去勇气或信心",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 lose 为核心，带固定宾语。"
+    },
+    {
+      "number": 107,
+      "englishIdiom": "make a killing",
+      "chineseMeaning": "获得巨额利润",
+      "structureType": "动词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 make 为核心，带固定宾语。 语义备注：次类：经济活动。"
+    },
+    {
+      "number": 108,
+      "englishIdiom": "make or break",
+      "chineseMeaning": "决定成败",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 5,
+      "note": "结构依据：由并列动词 make 和 break 构成固定动词短语。 语义备注：次类：结果状态。"
+    },
+    {
+      "number": 109,
+      "englishIdiom": "make short work of",
+      "chineseMeaning": "迅速轻易地完成或解决",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 make 为核心，带补足结构和介词宾语。 语义备注：次类：时间。"
+    },
+    {
+      "number": 110,
+      "englishIdiom": "make waves",
+      "chineseMeaning": "引起争议或制造影响",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 make 为核心，带固定宾语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 111,
+      "englishIdiom": "man of straw",
+      "chineseMeaning": "软弱不可靠或无实权的人",
+      "structureType": "名词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 1,
+      "note": "结构依据：以名词 man 为中心，由 of straw 后置修饰。 语义备注：次类：人物评价。"
+    },
+    {
+      "number": 112,
+      "englishIdiom": "marching orders",
+      "chineseMeaning": "被命令出发；被解雇",
+      "structureType": "名词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 3,
+      "note": "结构依据：以名词 orders 为中心，由分词 marching 前置修饰。 语义备注：次类：命令或工作。"
+    },
+    {
+      "number": 113,
+      "englishIdiom": "meet someone halfway",
+      "chineseMeaning": "妥协合作",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 meet 为核心，带所有格宾语和补足语。"
+    },
+    {
+      "number": 114,
+      "englishIdiom": "meet your match",
+      "chineseMeaning": "遇到势均力敌的对手",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 meet 为核心，带所有格和宾语。"
+    },
+    {
+      "number": 115,
+      "englishIdiom": "money talks",
+      "chineseMeaning": "金钱具有支配力",
+      "structureType": "从句/句子型",
+      "semanticCategory": "其他类",
+      "exampleCount": 5,
+      "note": "结构依据：含主语 money 和谓语 talks，是完整陈述句。 语义备注：次类：金钱与权力。"
+    },
+    {
+      "number": 116,
+      "englishIdiom": "move mountains",
+      "chineseMeaning": "完成看似不可能的大事",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 move 为核心，带固定宾语。 语义备注：次类：能力。"
+    },
+    {
+      "number": 117,
+      "englishIdiom": "muddy the waters",
+      "chineseMeaning": "把情况弄复杂或混淆",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 muddy 为核心，带固定宾语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 118,
+      "englishIdiom": "my foot!",
+      "chineseMeaning": "表示不相信对方的话",
+      "structureType": "从句/句子型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 2,
+      "note": "结构依据：固定省略式感叹句，用于否定前文。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 119,
+      "englishIdiom": "no can do",
+      "chineseMeaning": "不能做；拒绝",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 4,
+      "note": "结构依据：以情态动词 can 和动词 do 为核心，构成固定否定短语。"
+    },
+    {
+      "number": 120,
+      "englishIdiom": "no man's land",
+      "chineseMeaning": "无人控制的中间地带",
+      "structureType": "名词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 4,
+      "note": "结构依据：以名词 land 为中心，由所有格短语前置修饰。"
+    },
+    {
+      "number": 121,
+      "englishIdiom": "not all there",
+      "chineseMeaning": "神志不清或不够聪明",
+      "structureType": "形容词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 3,
+      "note": "结构依据：由否定词 not 修饰表语形容词性结构 all there。 语义备注：次类：心理状态。"
+    },
+    {
+      "number": 122,
+      "englishIdiom": "nothing to it",
+      "chineseMeaning": "很容易，没什么难度",
+      "structureType": "名词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 4,
+      "note": "结构依据：由代词 nothing 和补足语 to it 构成名词性短语。"
+    },
+    {
+      "number": 123,
+      "englishIdiom": "off the cuff",
+      "chineseMeaning": "即兴地，未经准备",
+      "structureType": "介词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 off 开头，构成固定方式状语。 语义备注：次类：时间。"
+    },
+    {
+      "number": 124,
+      "englishIdiom": "oil and water",
+      "chineseMeaning": "彼此格格不入",
+      "structureType": "名词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 5,
+      "note": "结构依据：由并列名词 oil 和 water 构成。"
+    },
+    {
+      "number": 125,
+      "englishIdiom": "on a roll",
+      "chineseMeaning": "连续成功，势头正旺",
+      "structureType": "介词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 on 开头，构成固定状态短语。 语义备注：次类：状态。"
+    },
+    {
+      "number": 126,
+      "englishIdiom": "on the dot",
+      "chineseMeaning": "准时地",
+      "structureType": "介词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 5,
+      "note": "结构依据：由介词 on 开头，构成固定时间状语。"
+    },
+    {
+      "number": 127,
+      "englishIdiom": "on the hoof",
+      "chineseMeaning": "仍在活动状态；边走边做",
+      "structureType": "介词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 2,
+      "note": "结构依据：由介词 on 开头，构成固定状态短语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 128,
+      "englishIdiom": "on the make",
+      "chineseMeaning": "谋求性关系或急于获利",
+      "structureType": "介词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 on 开头，构成固定状态短语。 语义备注：次类：人际关系。"
+    },
+    {
+      "number": 129,
+      "englishIdiom": "on the rebound",
+      "chineseMeaning": "失恋后情绪脆弱时开始新恋情",
+      "structureType": "介词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：由介词 on 开头，构成固定状态短语。 语义备注：次类：人际关系。"
+    },
+    {
+      "number": 130,
+      "englishIdiom": "on the side of the angels",
+      "chineseMeaning": "站在道义或正义一方",
+      "structureType": "介词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 on 开头，构成固定立场短语。 语义备注：次类：人际关系。"
+    },
+    {
+      "number": 131,
+      "englishIdiom": "out of line",
+      "chineseMeaning": "行为不当或越界",
+      "structureType": "介词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 2,
+      "note": "结构依据：由介词 out of 开头，构成固定状态短语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 132,
+      "englishIdiom": "out of the picture",
+      "chineseMeaning": "不再参与；被排除在外",
+      "structureType": "介词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 5,
+      "note": "结构依据：由介词 out of 开头，构成固定状态短语。"
+    },
+    {
+      "number": 133,
+      "englishIdiom": "over the moon",
+      "chineseMeaning": "欣喜若狂",
+      "structureType": "介词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：由介词 over 开头，构成固定情绪状态短语。"
+    },
+    {
+      "number": 134,
+      "englishIdiom": "over the top",
+      "chineseMeaning": "过度；夸张",
+      "structureType": "介词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 5,
+      "note": "结构依据：由介词 over 开头，构成固定程度状态短语。"
+    },
+    {
+      "number": 135,
+      "englishIdiom": "over the transom",
+      "chineseMeaning": "未经请求主动送达的信息",
+      "structureType": "介词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 3,
+      "note": "结构依据：由介词 over 开头，带地点补足语。"
+    },
+    {
+      "number": 136,
+      "englishIdiom": "part company",
+      "chineseMeaning": "分道扬镳；与某人分离",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 part 为核心，带固定宾语。"
+    },
+    {
+      "number": 137,
+      "englishIdiom": "peed off",
+      "chineseMeaning": "生气恼火",
+      "structureType": "形容词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 1,
+      "note": "结构依据：由分词形容词 peed 和 off 构成表语短语。"
+    },
+    {
+      "number": 138,
+      "englishIdiom": "pick up the tab",
+      "chineseMeaning": "付账",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 pick 为核心，带固定宾语。 语义备注：次类：金钱。"
+    },
+    {
+      "number": 139,
+      "englishIdiom": "pigs can fly",
+      "chineseMeaning": "根本不可能",
+      "structureType": "从句/句子型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 3,
+      "note": "结构依据：含主语 pigs 和谓语 can fly，是完整陈述句。 语义备注：次类：可能性。"
+    },
+    {
+      "number": 140,
+      "englishIdiom": "presence of mind",
+      "chineseMeaning": "临危不乱、头脑清醒",
+      "structureType": "名词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：以名词 presence 为中心，由 of mind 后置修饰。 语义备注：次类：认知。"
+    },
+    {
+      "number": 141,
+      "englishIdiom": "pull your punches",
+      "chineseMeaning": "手下留情或有所保留",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 6,
+      "note": "结构依据：以动词 pull 为核心，带所有格和宾语。 语义备注：次类：程度。"
+    },
+    {
+      "number": 142,
+      "englishIdiom": "put a damper on",
+      "chineseMeaning": "扫兴，抑制气氛",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 put 为核心，带固定宾语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 143,
+      "englishIdiom": "put paid to",
+      "chineseMeaning": "彻底终止或毁掉",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 put 和过去分词 paid 构成固定谓语短语。"
+    },
+    {
+      "number": 144,
+      "englishIdiom": "put the wind up",
+      "chineseMeaning": "使某人恐惧不安",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 put 为核心，带双宾语。"
+    },
+    {
+      "number": 145,
+      "englishIdiom": "put your cards on the table",
+      "chineseMeaning": "坦诚说明立场",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 put 为核心，带所有格和宾语。"
+    },
+    {
+      "number": 146,
+      "englishIdiom": "rack your brain",
+      "chineseMeaning": "绞尽脑汁思考",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 6,
+      "note": "结构依据：以动词 rack 为核心，带所有格和宾语。 语义备注：次类：认知。"
+    },
+    {
+      "number": 147,
+      "englishIdiom": "rock bottom",
+      "chineseMeaning": "最低点、最低谷",
+      "structureType": "名词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 4,
+      "note": "结构依据：以名词 bottom 为中心，由 rock 前置修饰。"
+    },
+    {
+      "number": 148,
+      "englishIdiom": "rule the roost",
+      "chineseMeaning": "当家做主，占支配地位",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 rule 为核心，带固定宾语。 语义备注：次类：权力。"
+    },
+    {
+      "number": 149,
+      "englishIdiom": "seen better days",
+      "chineseMeaning": "已不如从前，状况衰败",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 see 为核心，带宾语 better days。 语义备注：次类：状态。"
+    },
+    {
+      "number": 150,
+      "englishIdiom": "shuffle off this mortal coil",
+      "chineseMeaning": "死亡",
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 shuffle 为核心，带来源典故宾语。"
+    },
+    {
+      "number": 151,
+      "englishIdiom": "sick and tired",
+      "chineseMeaning": "极度厌烦",
+      "structureType": "形容词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 6,
+      "note": "结构依据：由并列形容词 sick 和 tired 构成表语短语。"
+    },
+    {
+      "number": 152,
+      "englishIdiom": "six feet under",
+      "chineseMeaning": "已死亡、被埋葬",
+      "structureType": "其他/无法归入上述类型",
+      "semanticCategory": "其他类",
+      "exampleCount": 3,
+      "note": "结构依据：数量短语加方位词 six feet under，构成固定状态表达。"
+    },
+    {
+      "number": 153,
+      "englishIdiom": "sleep like a log",
+      "chineseMeaning": "睡得很沉",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 sleep 为核心，带比较状语。"
+    },
+    {
+      "number": 154,
+      "englishIdiom": "slow burn",
+      "chineseMeaning": "逐渐产生并累积的情绪或吸引力",
+      "structureType": "名词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 2,
+      "note": "结构依据：以名词 burn 为中心，由 slow 前置修饰。 语义备注：次类：时间。"
+    },
+    {
+      "number": 155,
+      "englishIdiom": "sour grapes",
+      "chineseMeaning": "因得不到而贬低",
+      "structureType": "名词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：以名词 grapes 为中心，由 sour 前置修饰。"
+    },
+    {
+      "number": 156,
+      "englishIdiom": "speak of the devil",
+      "chineseMeaning": "说到某人，某人就出现",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 4,
+      "note": "结构依据：以祈使动词 speak 为核心，带固定介词短语。"
+    },
+    {
+      "number": 157,
+      "englishIdiom": "spill the beans",
+      "chineseMeaning": "泄露秘密",
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "exampleCount": 6,
+      "note": "结构依据：以动词 spill 为核心，带固定宾语。"
+    },
+    {
+      "number": 158,
+      "englishIdiom": "stand pat",
+      "chineseMeaning": "坚持原立场，不改变",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 2,
+      "note": "结构依据：以动词 stand 为核心，带状态补语。 语义备注：次类：决策。"
+    },
+    {
+      "number": 159,
+      "englishIdiom": "stand up and be counted",
+      "chineseMeaning": "公开表明立场、勇于担当",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：由并列动词 stand up 和 be counted 构成。 语义备注：次类：言语交际。"
+    },
+    {
+      "number": 160,
+      "englishIdiom": "take a powder",
+      "chineseMeaning": "突然离开、逃走",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 take 为核心，带固定宾语。"
+    },
+    {
+      "number": 161,
+      "englishIdiom": "take the bull by the horns",
+      "chineseMeaning": "勇敢正视并处理难题",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 3,
+      "note": "结构依据：以动词 take 为核心，带所有格和长宾语。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 162,
+      "englishIdiom": "tempt fate",
+      "chineseMeaning": "冒不必要的风险",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 tempt 为核心，带固定宾语。 语义备注：次类：风险。"
+    },
+    {
+      "number": 163,
+      "englishIdiom": "the icing on the cake",
+      "chineseMeaning": "锦上添花之物、额外好处",
+      "structureType": "名词短语型",
+      "semanticCategory": "数量程度类",
+      "exampleCount": 3,
+      "note": "结构依据：以名词 icing 为中心，由介词短语后置修饰。"
+    },
+    {
+      "number": 164,
+      "englishIdiom": "the joke is on someone",
+      "chineseMeaning": "取笑对象反成被嘲者",
+      "structureType": "从句/句子型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 2,
+      "note": "结构依据：含主语和谓语，是固定陈述句。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 165,
+      "englishIdiom": "the more the merrier",
+      "chineseMeaning": "人越多越热闹或越好",
+      "structureType": "从句/句子型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 2,
+      "note": "结构依据：比较级 the more 加 the merrier，形成固定关联句。 语义备注：次类：数量程度。"
+    },
+    {
+      "number": 166,
+      "englishIdiom": "there's no such thing as a free lunch",
+      "chineseMeaning": "没有不付代价的好处",
+      "structureType": "从句/句子型",
+      "semanticCategory": "其他类",
+      "exampleCount": 6,
+      "note": "结构依据：there be 存在句，含完整主谓结构。 语义备注：次类：价值判断。"
+    },
+    {
+      "number": 167,
+      "englishIdiom": "thick as thieves",
+      "chineseMeaning": "关系非常亲密",
+      "structureType": "形容词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 4,
+      "note": "结构依据：由形容词 thick 和比较补充 as thieves 构成。"
+    },
+    {
+      "number": 168,
+      "englishIdiom": "throw caution to the wind",
+      "chineseMeaning": "不顾风险，大胆行动",
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 4,
+      "note": "结构依据：以动词 throw 为核心，带固定宾语和方向补足语。 语义备注：次类：情感态度。"
+    },
+    {
+      "number": 169,
+      "englishIdiom": "too big for your boots",
+      "chineseMeaning": "自高自大、得意忘形",
+      "structureType": "形容词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：由表语形容词性结构 too big for boots 构成。"
+    },
+    {
+      "number": 170,
+      "englishIdiom": "turn over a new leaf",
+      "chineseMeaning": "改过自新、重新开始",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：以动词 turn 为核心，带方向和固定宾语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 171,
+      "englishIdiom": "under a cloud",
+      "chineseMeaning": "受怀疑、失宠或陷入阴霾",
+      "structureType": "介词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 2,
+      "note": "结构依据：由介词 under 开头，构成固定状态短语。 语义备注：次类：处境。"
+    },
+    {
+      "number": 172,
+      "englishIdiom": "up to no good",
+      "chineseMeaning": "打算做坏事或捣乱",
+      "structureType": "形容词短语型",
+      "semanticCategory": "动作行为类",
+      "exampleCount": 5,
+      "note": "结构依据：由表语形容词性结构 up to no good 构成。"
+    },
+    {
+      "number": 173,
+      "englishIdiom": "up with the lark",
+      "chineseMeaning": "很早起床",
+      "structureType": "介词短语型",
+      "semanticCategory": "时间空间类",
+      "exampleCount": 1,
+      "note": "结构依据：由 up 开头并以 with the lark 补足，构成固定方式短语。 语义备注：次类：动作行为。"
+    },
+    {
+      "number": 174,
+      "englishIdiom": "weak at the knees",
+      "chineseMeaning": "因激动、恐惧或爱慕而双腿发软",
+      "structureType": "形容词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 3,
+      "note": "结构依据：由形容词 weak 和地点补足语构成。 语义备注：次类：身体反应。"
+    },
+    {
+      "number": 175,
+      "englishIdiom": "whistle in the dark",
+      "chineseMeaning": "自我壮胆、盲目乐观",
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 whistle 为核心，带地点状语。"
+    },
+    {
+      "number": 176,
+      "englishIdiom": "wipe someone's eye",
+      "chineseMeaning": "先发制人，使某人占下风",
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "exampleCount": 1,
+      "note": "结构依据：以动词 wipe 为核心，带所有格和宾语。 语义备注：次类：竞争。"
+    },
+    {
+      "number": 177,
+      "englishIdiom": "with bated breath",
+      "chineseMeaning": "屏息以待，紧张期待",
+      "structureType": "介词短语型",
+      "semanticCategory": "情感态度类",
+      "exampleCount": 5,
+      "note": "结构依据：由介词 with 开头，构成固定方式状语。"
+    }
+  ],
+  "tree": [
+    {
+      "name": "动词短语型",
+      "children": [
+        {
+          "name": "情感态度类",
+          "children": [
+            {
+              "name": "come to terms with",
+              "value": 1
+            },
+            {
+              "name": "do the right thing",
+              "value": 1
+            },
+            {
+              "name": "don't hold your breath",
+              "value": 1
+            },
+            {
+              "name": "drown your sorrows",
+              "value": 1
+            },
+            {
+              "name": "get a life",
+              "value": 1
+            },
+            {
+              "name": "get someone's goat",
+              "value": 1
+            },
+            {
+              "name": "give someone the creeps",
+              "value": 1
+            },
+            {
+              "name": "go ballistic",
+              "value": 1
+            },
+            {
+              "name": "keep your pecker up",
+              "value": 1
+            },
+            {
+              "name": "kick up a fuss",
+              "value": 1
+            },
+            {
+              "name": "kick up your heels",
+              "value": 1
+            },
+            {
+              "name": "kicking and screaming",
+              "value": 1
+            },
+            {
+              "name": "let your hair down",
+              "value": 1
+            },
+            {
+              "name": "lose heart",
+              "value": 1
+            },
+            {
+              "name": "put a damper on",
+              "value": 1
+            },
+            {
+              "name": "put the wind up",
+              "value": 1
+            },
+            {
+              "name": "stand pat",
+              "value": 1
+            },
+            {
+              "name": "stand up and be counted",
+              "value": 1
+            },
+            {
+              "name": "turn over a new leaf",
+              "value": 1
+            },
+            {
+              "name": "whistle in the dark",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "动作行为类",
+          "children": [
+            {
+              "name": "bark up the wrong tree",
+              "value": 1
+            },
+            {
+              "name": "batten down the hatches",
+              "value": 1
+            },
+            {
+              "name": "beard the lion in his den",
+              "value": 1
+            },
+            {
+              "name": "bite off more than you can chew",
+              "value": 1
+            },
+            {
+              "name": "burn rubber",
+              "value": 1
+            },
+            {
+              "name": "call it a day",
+              "value": 1
+            },
+            {
+              "name": "chew the cud",
+              "value": 1
+            },
+            {
+              "name": "come to grips with",
+              "value": 1
+            },
+            {
+              "name": "come to think of it",
+              "value": 1
+            },
+            {
+              "name": "cool your heels",
+              "value": 1
+            },
+            {
+              "name": "do a runner",
+              "value": 1
+            },
+            {
+              "name": "drop the ball",
+              "value": 1
+            },
+            {
+              "name": "fight tooth and nail",
+              "value": 1
+            },
+            {
+              "name": "fish in troubled waters",
+              "value": 1
+            },
+            {
+              "name": "give something a miss",
+              "value": 1
+            },
+            {
+              "name": "go all the way",
+              "value": 1
+            },
+            {
+              "name": "have a bash",
+              "value": 1
+            },
+            {
+              "name": "hit the hay",
+              "value": 1
+            },
+            {
+              "name": "hold the fort",
+              "value": 1
+            },
+            {
+              "name": "keep a lid on",
+              "value": 1
+            },
+            {
+              "name": "keep tabs on",
+              "value": 1
+            },
+            {
+              "name": "kill the goose that lays the golden eggs",
+              "value": 1
+            },
+            {
+              "name": "make short work of",
+              "value": 1
+            },
+            {
+              "name": "move mountains",
+              "value": 1
+            },
+            {
+              "name": "pick up the tab",
+              "value": 1
+            },
+            {
+              "name": "pull your punches",
+              "value": 1
+            },
+            {
+              "name": "put paid to",
+              "value": 1
+            },
+            {
+              "name": "rack your brain",
+              "value": 1
+            },
+            {
+              "name": "sleep like a log",
+              "value": 1
+            },
+            {
+              "name": "take a powder",
+              "value": 1
+            },
+            {
+              "name": "take the bull by the horns",
+              "value": 1
+            },
+            {
+              "name": "tempt fate",
+              "value": 1
+            },
+            {
+              "name": "throw caution to the wind",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "时间空间类",
+          "children": [
+            {
+              "name": "bring up the rear",
+              "value": 1
+            },
+            {
+              "name": "buy time",
+              "value": 1
+            },
+            {
+              "name": "come of age",
+              "value": 1
+            },
+            {
+              "name": "come to a head",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "数量程度类",
+          "children": [
+            {
+              "name": "keep body and soul together",
+              "value": 1
+            },
+            {
+              "name": "keep the wolf from the door",
+              "value": 1
+            },
+            {
+              "name": "make a killing",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "人际关系类",
+          "children": [
+            {
+              "name": "curry favour",
+              "value": 1
+            },
+            {
+              "name": "give as good as you get",
+              "value": 1
+            },
+            {
+              "name": "go dutch",
+              "value": 1
+            },
+            {
+              "name": "go native",
+              "value": 1
+            },
+            {
+              "name": "kiss and make up",
+              "value": 1
+            },
+            {
+              "name": "lend a hand",
+              "value": 1
+            },
+            {
+              "name": "make waves",
+              "value": 1
+            },
+            {
+              "name": "meet someone halfway",
+              "value": 1
+            },
+            {
+              "name": "meet your match",
+              "value": 1
+            },
+            {
+              "name": "part company",
+              "value": 1
+            },
+            {
+              "name": "rule the roost",
+              "value": 1
+            },
+            {
+              "name": "wipe someone's eye",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "言语交际类",
+          "children": [
+            {
+              "name": "bite your tongue",
+              "value": 1
+            },
+            {
+              "name": "cop a plea",
+              "value": 1
+            },
+            {
+              "name": "cross my heart",
+              "value": 1
+            },
+            {
+              "name": "drop a hint",
+              "value": 1
+            },
+            {
+              "name": "get wind of",
+              "value": 1
+            },
+            {
+              "name": "hit the headlines",
+              "value": 1
+            },
+            {
+              "name": "hit the nail on the head",
+              "value": 1
+            },
+            {
+              "name": "hold your tongue",
+              "value": 1
+            },
+            {
+              "name": "lend an ear",
+              "value": 1
+            },
+            {
+              "name": "muddy the waters",
+              "value": 1
+            },
+            {
+              "name": "no can do",
+              "value": 1
+            },
+            {
+              "name": "put your cards on the table",
+              "value": 1
+            },
+            {
+              "name": "speak of the devil",
+              "value": 1
+            },
+            {
+              "name": "spill the beans",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "自然天气类",
+          "children": [
+            {
+              "name": "chuck it down",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "其他类",
+          "children": [
+            {
+              "name": "bite the dust",
+              "value": 1
+            },
+            {
+              "name": "come unstuck",
+              "value": 1
+            },
+            {
+              "name": "have a tiger by the tail",
+              "value": 1
+            },
+            {
+              "name": "have been around",
+              "value": 1
+            },
+            {
+              "name": "have it easy",
+              "value": 1
+            },
+            {
+              "name": "know your onions",
+              "value": 1
+            },
+            {
+              "name": "make or break",
+              "value": 1
+            },
+            {
+              "name": "seen better days",
+              "value": 1
+            },
+            {
+              "name": "shuffle off this mortal coil",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "介词短语型",
+      "children": [
+        {
+          "name": "情感态度类",
+          "children": [
+            {
+              "name": "beside yourself",
+              "value": 1
+            },
+            {
+              "name": "for crying out loud",
+              "value": 1
+            },
+            {
+              "name": "on the rebound",
+              "value": 1
+            },
+            {
+              "name": "on the side of the angels",
+              "value": 1
+            },
+            {
+              "name": "over the moon",
+              "value": 1
+            },
+            {
+              "name": "under a cloud",
+              "value": 1
+            },
+            {
+              "name": "with bated breath",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "动作行为类",
+          "children": [
+            {
+              "name": "on the make",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "时间空间类",
+          "children": [
+            {
+              "name": "around the clock",
+              "value": 1
+            },
+            {
+              "name": "for donkey's years",
+              "value": 1
+            },
+            {
+              "name": "from scratch",
+              "value": 1
+            },
+            {
+              "name": "in the fast lane",
+              "value": 1
+            },
+            {
+              "name": "on the dot",
+              "value": 1
+            },
+            {
+              "name": "on the hoof",
+              "value": 1
+            },
+            {
+              "name": "up with the lark",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "数量程度类",
+          "children": [
+            {
+              "name": "above par",
+              "value": 1
+            },
+            {
+              "name": "at full tilt",
+              "value": 1
+            },
+            {
+              "name": "over the top",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "人际关系类",
+          "children": [
+            {
+              "name": "at daggers drawn",
+              "value": 1
+            },
+            {
+              "name": "at loggerheads",
+              "value": 1
+            },
+            {
+              "name": "in bed with",
+              "value": 1
+            },
+            {
+              "name": "in someone's pocket",
+              "value": 1
+            },
+            {
+              "name": "out of line",
+              "value": 1
+            },
+            {
+              "name": "out of the picture",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "言语交际类",
+          "children": [
+            {
+              "name": "in black and white",
+              "value": 1
+            },
+            {
+              "name": "off the cuff",
+              "value": 1
+            },
+            {
+              "name": "over the transom",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "其他类",
+          "children": [
+            {
+              "name": "in hot water",
+              "value": 1
+            },
+            {
+              "name": "in the dock",
+              "value": 1
+            },
+            {
+              "name": "on a roll",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "名词短语型",
+      "children": [
+        {
+          "name": "情感态度类",
+          "children": [
+            {
+              "name": "bundle of joy",
+              "value": 1
+            },
+            {
+              "name": "hard cheese",
+              "value": 1
+            },
+            {
+              "name": "heart and soul",
+              "value": 1
+            },
+            {
+              "name": "presence of mind",
+              "value": 1
+            },
+            {
+              "name": "slow burn",
+              "value": 1
+            },
+            {
+              "name": "sour grapes",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "动作行为类",
+          "children": [
+            {
+              "name": "couch potato",
+              "value": 1
+            },
+            {
+              "name": "daylight robbery",
+              "value": 1
+            },
+            {
+              "name": "five-finger discount",
+              "value": 1
+            },
+            {
+              "name": "forty winks",
+              "value": 1
+            },
+            {
+              "name": "land of nod",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "时间空间类",
+          "children": [
+            {
+              "name": "no man's land",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "数量程度类",
+          "children": [
+            {
+              "name": "bugger all",
+              "value": 1
+            },
+            {
+              "name": "feast or famine",
+              "value": 1
+            },
+            {
+              "name": "nothing to it",
+              "value": 1
+            },
+            {
+              "name": "rock bottom",
+              "value": 1
+            },
+            {
+              "name": "the icing on the cake",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "人际关系类",
+          "children": [
+            {
+              "name": "brownie point",
+              "value": 1
+            },
+            {
+              "name": "dog in the manger",
+              "value": 1
+            },
+            {
+              "name": "man of straw",
+              "value": 1
+            },
+            {
+              "name": "oil and water",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "言语交际类",
+          "children": [
+            {
+              "name": "food for thought",
+              "value": 1
+            },
+            {
+              "name": "green light",
+              "value": 1
+            },
+            {
+              "name": "marching orders",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "自然天气类",
+          "children": [
+            {
+              "name": "act of god",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "其他类",
+          "children": [
+            {
+              "name": "bits and bobs",
+              "value": 1
+            },
+            {
+              "name": "claim to fame",
+              "value": 1
+            },
+            {
+              "name": "dead wood",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "形容词短语型",
+      "children": [
+        {
+          "name": "情感态度类",
+          "children": [
+            {
+              "name": "peed off",
+              "value": 1
+            },
+            {
+              "name": "sick and tired",
+              "value": 1
+            },
+            {
+              "name": "too big for your boots",
+              "value": 1
+            },
+            {
+              "name": "weak at the knees",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "身体部位类",
+          "children": [
+            {
+              "name": "drunk as a lord",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "动作行为类",
+          "children": [
+            {
+              "name": "up to no good",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "数量程度类",
+          "children": [
+            {
+              "name": "crystal clear",
+              "value": 1
+            },
+            {
+              "name": "easy as pie",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "人际关系类",
+          "children": [
+            {
+              "name": "high and dry",
+              "value": 1
+            },
+            {
+              "name": "thick as thieves",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "其他类",
+          "children": [
+            {
+              "name": "not all there",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "从句/句子型",
+      "children": [
+        {
+          "name": "数量程度类",
+          "children": [
+            {
+              "name": "pigs can fly",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "人际关系类",
+          "children": [
+            {
+              "name": "an englishman's home is his castle",
+              "value": 1
+            },
+            {
+              "name": "charity begins at home",
+              "value": 1
+            },
+            {
+              "name": "the joke is on someone",
+              "value": 1
+            },
+            {
+              "name": "the more the merrier",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "言语交际类",
+          "children": [
+            {
+              "name": "my foot!",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "其他类",
+          "children": [
+            {
+              "name": "all things being equal",
+              "value": 1
+            },
+            {
+              "name": "money talks",
+              "value": 1
+            },
+            {
+              "name": "there's no such thing as a free lunch",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "其他/无法归入上述类型",
+      "children": [
+        {
+          "name": "数量程度类",
+          "children": [
+            {
+              "name": "hand to mouth",
+              "value": 1
+            },
+            {
+              "name": "left and right",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "name": "其他类",
+          "children": [
+            {
+              "name": "six feet under",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "structureType": "动词短语型",
+      "semanticCategory": "情感态度类",
+      "idiomCount": 20
+    },
+    {
+      "structureType": "动词短语型",
+      "semanticCategory": "动作行为类",
+      "idiomCount": 33
+    },
+    {
+      "structureType": "动词短语型",
+      "semanticCategory": "时间空间类",
+      "idiomCount": 4
+    },
+    {
+      "structureType": "动词短语型",
+      "semanticCategory": "数量程度类",
+      "idiomCount": 3
+    },
+    {
+      "structureType": "动词短语型",
+      "semanticCategory": "人际关系类",
+      "idiomCount": 12
+    },
+    {
+      "structureType": "动词短语型",
+      "semanticCategory": "言语交际类",
+      "idiomCount": 14
+    },
+    {
+      "structureType": "动词短语型",
+      "semanticCategory": "自然天气类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "动词短语型",
+      "semanticCategory": "其他类",
+      "idiomCount": 9
+    },
+    {
+      "structureType": "介词短语型",
+      "semanticCategory": "情感态度类",
+      "idiomCount": 7
+    },
+    {
+      "structureType": "介词短语型",
+      "semanticCategory": "动作行为类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "介词短语型",
+      "semanticCategory": "时间空间类",
+      "idiomCount": 7
+    },
+    {
+      "structureType": "介词短语型",
+      "semanticCategory": "数量程度类",
+      "idiomCount": 3
+    },
+    {
+      "structureType": "介词短语型",
+      "semanticCategory": "人际关系类",
+      "idiomCount": 6
+    },
+    {
+      "structureType": "介词短语型",
+      "semanticCategory": "言语交际类",
+      "idiomCount": 3
+    },
+    {
+      "structureType": "介词短语型",
+      "semanticCategory": "其他类",
+      "idiomCount": 3
+    },
+    {
+      "structureType": "名词短语型",
+      "semanticCategory": "情感态度类",
+      "idiomCount": 6
+    },
+    {
+      "structureType": "名词短语型",
+      "semanticCategory": "动作行为类",
+      "idiomCount": 5
+    },
+    {
+      "structureType": "名词短语型",
+      "semanticCategory": "时间空间类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "名词短语型",
+      "semanticCategory": "数量程度类",
+      "idiomCount": 5
+    },
+    {
+      "structureType": "名词短语型",
+      "semanticCategory": "人际关系类",
+      "idiomCount": 4
+    },
+    {
+      "structureType": "名词短语型",
+      "semanticCategory": "言语交际类",
+      "idiomCount": 3
+    },
+    {
+      "structureType": "名词短语型",
+      "semanticCategory": "自然天气类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "名词短语型",
+      "semanticCategory": "其他类",
+      "idiomCount": 3
+    },
+    {
+      "structureType": "形容词短语型",
+      "semanticCategory": "情感态度类",
+      "idiomCount": 4
+    },
+    {
+      "structureType": "形容词短语型",
+      "semanticCategory": "身体部位类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "形容词短语型",
+      "semanticCategory": "动作行为类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "形容词短语型",
+      "semanticCategory": "数量程度类",
+      "idiomCount": 2
+    },
+    {
+      "structureType": "形容词短语型",
+      "semanticCategory": "人际关系类",
+      "idiomCount": 2
+    },
+    {
+      "structureType": "形容词短语型",
+      "semanticCategory": "其他类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "从句/句子型",
+      "semanticCategory": "数量程度类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "从句/句子型",
+      "semanticCategory": "人际关系类",
+      "idiomCount": 4
+    },
+    {
+      "structureType": "从句/句子型",
+      "semanticCategory": "言语交际类",
+      "idiomCount": 1
+    },
+    {
+      "structureType": "从句/句子型",
+      "semanticCategory": "其他类",
+      "idiomCount": 3
+    },
+    {
+      "structureType": "其他/无法归入上述类型",
+      "semanticCategory": "数量程度类",
+      "idiomCount": 2
+    },
+    {
+      "structureType": "其他/无法归入上述类型",
+      "semanticCategory": "其他类",
+      "idiomCount": 1
+    }
+  ]
+}
